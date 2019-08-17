@@ -1,4 +1,3 @@
-# Welcome to the agentscad wiki!
 
 ## Tutorial for screws
 
