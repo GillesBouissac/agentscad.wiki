@@ -1,0 +1,95 @@
+<table>
+<tr>
+<th>Step</th>
+<th>Code</th>
+<th>Result</th>
+</tr>
+<tr>
+<td>Sinusoidal</td>
+<td><pre>
+use &lt;hirthJoint.scad&gt;
+$fn=100;
+// Sinusoidal profile
+//   Radius:       10 mm
+//   Nb tooth:     21
+//   Tooth height: 1.2 mm
+hirthJointSinus( 10, 21, 1.2 );
+</pre></td>
+<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirthJointSinus.png" width="200"/></td>
+</tr>
+<tr>
+<td>Shoulder</td>
+<td><pre>
+use &lt;hirthJoint.scad&gt;
+$fn=100;
+// Sinusoidal profile with shoulder
+//   Radius:          10 mm
+//   Nb tooth:        21
+//   Tooth height:    1.2 mm
+//   Shoulder height: 2 mm
+hirthJointSinus( 10, 21, 1.2, 2 );
+</pre></td>
+<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirthJointShoulder.png" width="200"/></td>
+</tr>
+<tr>
+<td>Inlay</td>
+<td><pre>
+use &lt;hirthJoint.scad&gt;
+$fn=100;
+// Sinusoidal profile with shoulder and inlay
+//   Radius:          10 mm
+//   Nb tooth:        21
+//   Tooth height:    1.2 mm
+//   Shoulder height: 2 mm
+//   Inlay height:    1 mm
+hirthJointSinus( 10, 21, 1.2, 2, 1 );
+</pre></td>
+<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirthJointInlay.png" width="200"/></td>
+</tr>
+<tr>
+<td>Triangle</td>
+<td><pre>
+use &lt;hirthJoint.scad&gt;
+$fn=100;
+// Triangle profile
+//   Radius:          10 mm
+//   Nb tooth:        21
+//   Tooth height:    1.2 mm
+//   Shoulder height: 1 mm
+//   Inlay height:    1 mm
+hirthJointTriangle( 10, 21, 1.2, 1, 1 );
+</pre></td>
+<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirthJointTriangle.png" width="200"/></td>
+</tr>
+<tr>
+<td>Rectangle</td>
+<td><pre>
+use &lt;hirthJoint.scad&gt;
+$fn=100;
+// Rectangle profile
+//   Radius:          10 mm
+//   Nb tooth:        21
+//   Tooth height:    1.2 mm
+//   Shoulder height: 1 mm
+//   Inlay height:    1 mm
+hirthJointRectangle( 10, 21, 1.2, 1, 1 );
+</pre></td>
+<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirthJointRectangle.png" width="200"/></td>
+</tr>
+<tr>
+<td>Passage</td>
+<td><pre>
+use &lt;hirthJoint.scad&gt;
+$fn=100;
+// Inlay passage
+//   Radius:          10 mm
+//   Inlay height:    1 mm
+difference() {
+    translate( [0,0,-2] )
+        cylinder( r=15, h=4, center=true );
+    hirthJointPassage( 10, 1 );
+}
+</pre></td>
+<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirthJointPassage.png" width="200"/></td>
+</tr>
+</table>
