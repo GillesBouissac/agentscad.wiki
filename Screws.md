@@ -20,7 +20,7 @@ module showcaseWalls( wh1, wh2, ww=200, wp=20 ) {
 }
 showcaseWalls (3,10,15);
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/mx-screw-block.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-block.png" width="200"/></td>
 </tr>
 <tr>
 <td>Passage</td>
@@ -36,21 +36,21 @@ difference() {
     mxScrewPassage  (screw,3);
 }
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/mx-screw-passage.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-passage.png" width="200"/></td>
 </tr>
 <tr>
 <td>Allen</td>
 <td><pre>
 #screwAllen  (screw);
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/mx-screw-in-place.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-in-place.png" width="200"/></td>
 </tr>
 <tr>
 <td>Hexagonal</td>
 <td><pre>
 #mxScrewHexagonal  (screw);
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/mx-screw-in-place-hexa.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-in-place-hexa.png" width="200"/></td>
 </tr>
 <tr>
 <td>Tight passage<br>allen</td>
@@ -62,7 +62,7 @@ difference() {
     mxScrewAllenPassage  (screw,3);
 }
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/mx-screw-tight-allen.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-allen.png" width="200"/></td>
 </tr>
 <tr>
 <td>Tight passage<br>hexagonal</td>
@@ -74,6 +74,6 @@ difference() {
     mxScrewHexagonalPassage  (screw,3);
 }
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/mx-screw-tight-hexa.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-hexa.png" width="200"/></td>
 </tr>
 </table>
