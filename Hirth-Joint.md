@@ -15,7 +15,7 @@ $fn=100;
 //   Tooth height: 1.2 mm
 hirthJointSinus( 10, 21, 1.2 );
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirth-joint-sinus.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-sinus.png" width="200"/></td>
 </tr>
 <tr>
 <td>Shoulder</td>
@@ -29,7 +29,7 @@ $fn=100;
 //   Shoulder height: 2 mm
 hirthJointSinus( 10, 21, 1.2, 2 );
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirth-joint-shoulder.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-shoulder.png" width="200"/></td>
 </tr>
 <tr>
 <td>Inlay</td>
@@ -44,7 +44,7 @@ $fn=100;
 //   Inlay height:    1 mm
 hirthJointSinus( 10, 21, 1.2, 2, 1 );
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirth-joint-inlay.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-inlay.png" width="200"/></td>
 </tr>
 <tr>
 <td>Triangle</td>
@@ -59,7 +59,7 @@ $fn=100;
 //   Inlay height:    1 mm
 hirthJointTriangle( 10, 21, 1.2, 1, 1 );
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirth-joint-triangle.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-triangle.png" width="200"/></td>
 </tr>
 <tr>
 <td>Rectangle</td>
@@ -74,7 +74,7 @@ $fn=100;
 //   Inlay height:    1 mm
 hirthJointRectangle( 10, 21, 1.2, 1, 1 );
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirth-joint-rectangle.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-rectangle.png" width="200"/></td>
 </tr>
 <tr>
 <td>Passage</td>
@@ -90,6 +90,6 @@ difference() {
     hirthJointPassage( 10, 1 );
 }
 </pre></td>
-<td><img src="https://github.com/GillesBouissac/agentscad/blob/master/img/hirth-joint-passage.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-passage.png" width="200"/></td>
 </tr>
 </table>
