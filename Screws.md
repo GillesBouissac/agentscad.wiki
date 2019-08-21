@@ -35,14 +35,14 @@ difference() {
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-passage.png" width="200"/></td>
 </tr>
 <tr>
-<td>Allen</td>
+<td>Allen bolt</td>
 <td><pre>
 #mxBoltAllen  (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-in-place.png" width="200"/></td>
 </tr>
 <tr>
-<td>Hexagonal</td>
+<td>Hexagonal bolt</td>
 <td><pre>
 #mxBoltHexagonal  (screw);
 </pre></td>
