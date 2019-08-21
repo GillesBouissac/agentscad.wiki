@@ -25,11 +25,7 @@ showcaseWalls (3,10,15);
 <tr>
 <td>Passage</td>
 <td><pre>
-use &lt;screw.scad&gt;
-$fn=100;
-module showcaseWalls( wh1, wh2, ww=200, wp=20 ) {
-   ...
-}
+...
 screw = M3(10);
 difference() {
     showcaseWalls (3,10,15);
