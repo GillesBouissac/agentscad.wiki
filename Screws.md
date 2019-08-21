@@ -23,7 +23,7 @@ showcaseWalls (3,10,15);
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-block.png" width="200"/></td>
 </tr>
 <tr>
-<td>Passage</td>
+<td>Bolt passage</td>
 <td><pre>
 ...
 screw = M3(10);
