@@ -20,7 +20,7 @@ module showcaseWalls( wh1, wh2, ww=200, wp=20 ) {
 }
 showcaseWalls (3,10,15);
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-block.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-01-walls.png" width="200"/></td>
 </tr>
 <tr>
 <td>Bolt passage</td>
@@ -32,21 +32,21 @@ difference() {
     mxBoltPassage  (screw,3);
 }
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-passage.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-02-bolt-passage.png" width="200"/></td>
 </tr>
 <tr>
 <td>Allen bolt</td>
 <td><pre>
 #mxBoltAllen  (screw);
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-in-place.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-03-bolt-allen.png" width="200"/></td>
 </tr>
 <tr>
 <td>Hexagonal bolt</td>
 <td><pre>
 #mxBoltHexagonal  (screw);
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-in-place-hexa.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-04-bolt-hexa.png" width="200"/></td>
 </tr>
 <tr>
 <td>Tight passage<br>allen</td>
@@ -59,7 +59,7 @@ difference() {
 }
 %mxBoltAllen (screw);
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-allen.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-05-tight-allen.png" width="200"/></td>
 </tr>
 <tr>
 <td>Tight passage<br>hexagonal</td>
@@ -72,6 +72,67 @@ difference() {
 }
 %mxBoltHexagonal (screw);
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-hexa.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-06-tight-hexa.png" width="200"/></td>
+</tr>
+<tr>
+<td>Nut passage</td>
+<td><pre>
+...
+difference() {
+    showcaseWalls (3,10,15);
+    mxBoltHexagonalPassage (screw,3);
+    translate( [0,0,-mxThreadL(screw)] )
+        mxNutPassage (screw);
+}
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-07-nut-passage.png" width="200"/></td>
+</tr>
+<tr>
+<td>Hexagonal nut</td>
+<td><pre>
+...
+translate( [0,0,-mxThreadL(screw)] )
+    %mxNutHexagonal (screw);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-08-nut-hexa.png" width="200"/></td>
+</tr>
+<tr>
+<td>Square nut</td>
+<td><pre>
+...
+translate( [0,0,-mxThreadL(screw)] )
+    %mxNutSquare (screw);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-09-nut-square.png" width="200"/></td>
+</tr>
+<tr>
+<td>Hexagonal nut passage</td>
+<td><pre>
+...
+difference() {
+    showcaseWalls (3,10,15);
+    mxBoltHexagonalPassage (screw,3);
+    translate( [0,0,-mxThreadL(screw)] )
+        mxNutHexagonalPassage (screw);
+}
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-10-nut-tight-hexa.png" width="200"/></td>
+</tr>
+<tr>
+<td>Square nut passage</td>
+<td><pre>
+...
+difference() {
+    translate ( [0,-3,0] )
+        showcaseWalls (3,10,15);
+    mxBoltPassage (screw,3);
+    translate( [0,0,-mxThreadL(screw)+4] )
+        mxNutSquarePassage (screw);
+}
+%mxBoltHexagonal (screw,12);
+translate( [0,0,-mxThreadL(screw)+4] )
+    %mxNutSquare (screw);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/imgmx-screw-11-nut-tight-square.png" width="200"/></td>
 </tr>
 </table>
