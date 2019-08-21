@@ -33,7 +33,7 @@ module showcaseWalls( wh1, wh2, ww=200, wp=20 ) {
 screw = M3(10);
 difference() {
     showcaseWalls (3,10,15);
-    mxScrewPassage  (screw,3);
+    mxBoltPassage  (screw,3);
 }
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-passage.png" width="200"/></td>
@@ -41,14 +41,14 @@ difference() {
 <tr>
 <td>Allen</td>
 <td><pre>
-#screwAllen  (screw);
+#mxBoltAllen  (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-in-place.png" width="200"/></td>
 </tr>
 <tr>
 <td>Hexagonal</td>
 <td><pre>
-#mxScrewHexagonal  (screw);
+#mxBoltHexagonal  (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-in-place-hexa.png" width="200"/></td>
 </tr>
@@ -59,7 +59,7 @@ difference() {
 screw = M3(10);
 difference() {
     showcaseWalls (3,10,15);
-    mxScrewAllenPassage  (screw,3);
+    mxBoltAllenPassage  (screw,3);
 }
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-allen.png" width="200"/></td>
@@ -71,7 +71,7 @@ difference() {
 screw = M3(10);
 difference() {
     showcaseWalls (3,10,15);
-    mxScrewHexagonalPassage  (screw,3);
+    mxBoltHexagonalPassage  (screw,3);
 }
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-hexa.png" width="200"/></td>
