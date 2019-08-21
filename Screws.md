@@ -133,6 +133,6 @@ difference() {
 translate( [0,0,-mxThreadL(screw)+4] )
     %mxNutSquare (screw);
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/imgmx-screw-11-nut-tight-square.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-11-nut-tight-square.png" width="200"/></td>
 </tr>
 </table>
