@@ -55,8 +55,9 @@ difference() {
 screw = M3(10);
 difference() {
     showcaseWalls (3,10,15);
-    mxBoltAllenPassage  (screw,3);
+    mxBoltAllenPassage (screw,3);
 }
+%mxBoltAllen (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-allen.png" width="200"/></td>
 </tr>
@@ -67,8 +68,9 @@ difference() {
 screw = M3(10);
 difference() {
     showcaseWalls (3,10,15);
-    mxBoltHexagonalPassage  (screw,3);
+    mxBoltHexagonalPassage (screw,3);
 }
+%mxBoltHexagonal (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-tight-hexa.png" width="200"/></td>
 </tr>
