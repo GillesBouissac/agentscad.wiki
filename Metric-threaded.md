@@ -1,3 +1,59 @@
 Full functional bolts 3D printable
 
-todo
+<table>
+
+<tr>
+<th>Step</th>
+<th>Code</th>
+<th>Result</th>
+</tr>
+
+<tr>
+<td>Hexagonal nut</td>
+<td><pre>
+use &lt;mx-thread.scad&gt;
+$fn=50;
+
+screw  = M6();
+mxNutHexagonalThreaded(screw);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-thread-01-nut-hexa.png" width="200"/></td>
+</tr>
+<tr>
+<td>Square nut</td>
+<td><pre>
+use &lt;mx-thread.scad&gt;
+$fn=50;
+
+screw  = M6();
+mxNutSquareThreaded(screw);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-thread-02-nut-square.png" width="200"/></td>
+</tr>
+<tr>
+<td>Hexagonal bolt</td>
+<td><pre>
+use &lt;mx-thread.scad&gt;
+$fn=50;
+
+// Bolt with 10mm thread length
+screw  = M6();
+mxBoltHexagonalThreaded(screw,10);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-thread-03-bot-hexa.png" width="200"/></td>
+</tr>
+<tr>
+<td>Allen bolt</td>
+<td><pre>
+use &lt;mx-thread.scad&gt;
+$fn=50;
+
+// Bolt with 20mm thread length
+screw  = M6();
+mxBoltAllenThreaded(screw,20);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-thread-04-bot-allen.png" width="200"/></td>
+</tr>
+
+</table>
+
