@@ -8,6 +8,7 @@ The folder `libraries` might not exist you have to create it yourself.
 Just download as ZIP and unzip in libraries:
 * https://github.com/openscad/scad-utils
 * https://github.com/openscad/list-comprehension-demos
+* https://github.com/GillesBouissac/agentscad
 
 The result should be:
 ```
@@ -15,8 +16,9 @@ The result should be:
     \__Documents
        \__ OpenSCAD
            \__ libraries
-               \__ scad-utils
+               \__ agentscad
                \__ list-comprehension-demos
+               \__ scad-utils
 ```
 
 ## Tutorial
