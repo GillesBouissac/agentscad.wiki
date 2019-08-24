@@ -6,7 +6,7 @@
 
 ## [[Tutorial for metric threaded bolts|Threaded]]
 
-[[img/panel-mx-threaded.png|Panel of Mx threaded bolts|]]
+[[img/panel-mx-thread.png|Panel of Mx threaded bolts|]]
 
 ## [[Tutorial for hirthJoint|Hirth Joint]]
 
