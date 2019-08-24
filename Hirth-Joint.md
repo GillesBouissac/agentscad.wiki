@@ -29,7 +29,7 @@ The result should be:
 <tr>
 <td>Sinusoidal</td>
 <td><pre>
-use &lt;agentscad/hirthJoint.scad&gt;
+use &lt;agentscad/hirth-joint.scad&gt;
 $fn=100;
 // Sinusoidal profile
 //   Radius:       10 mm
@@ -42,7 +42,7 @@ hirthJointSinus( 10, 21, 1.2 );
 <tr>
 <td>Shoulder</td>
 <td><pre>
-use &lt;agentscad/hirthJoint.scad&gt;
+use &lt;agentscad/hirth-joint.scad&gt;
 $fn=100;
 // Sinusoidal profile with shoulder
 //   Radius:          10 mm
@@ -56,7 +56,7 @@ hirthJointSinus( 10, 21, 1.2, 2 );
 <tr>
 <td>Inlay</td>
 <td><pre>
-use &lt;agentscad/hirthJoint.scad&gt;
+use &lt;agentscad/hirth-joint.scad&gt;
 $fn=100;
 // Sinusoidal profile with shoulder and inlay
 //   Radius:          10 mm
@@ -71,7 +71,7 @@ hirthJointSinus( 10, 21, 1.2, 2, 1 );
 <tr>
 <td>Triangle</td>
 <td><pre>
-use &lt;agentscad/hirthJoint.scad&gt;
+use &lt;agentscad/hirth-joint.scad&gt;
 $fn=100;
 // Triangle profile
 //   Radius:          10 mm
@@ -86,7 +86,7 @@ hirthJointTriangle( 10, 21, 1.2, 1, 1 );
 <tr>
 <td>Rectangle</td>
 <td><pre>
-use &lt;agentscad/hirthJoint.scad&gt;
+use &lt;agentscad/hirth-joint.scad&gt;
 $fn=100;
 // Rectangle profile
 //   Radius:          10 mm
@@ -101,7 +101,7 @@ hirthJointRectangle( 10, 21, 1.2, 1, 1 );
 <tr>
 <td>Passage</td>
 <td><pre>
-use &lt;agentscad/hirthJoint.scad&gt;
+use &lt;agentscad/hirth-joint.scad&gt;
 $fn=100;
 // Inlay passage
 //   Radius:          10 mm
