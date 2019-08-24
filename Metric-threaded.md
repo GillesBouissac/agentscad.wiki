@@ -34,7 +34,9 @@ The result should be:
 <tr>
 <td>Hexagonal nut</td>
 <td><pre>
+use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
+
 $fn=50;
 
 screw  = M6();
@@ -45,7 +47,9 @@ mxNutHexagonalThreaded(screw);
 <tr>
 <td>Square nut</td>
 <td><pre>
+use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
+
 $fn=50;
 
 screw  = M6();
@@ -56,6 +60,7 @@ mxNutSquareThreaded(screw);
 <tr>
 <td>Hexagonal bolt</td>
 <td><pre>
+use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
 $fn=50;
 
@@ -68,6 +73,7 @@ mxBoltHexagonalThreaded(screw,10);
 <tr>
 <td>Allen bolt</td>
 <td><pre>
+use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
 $fn=50;
 
