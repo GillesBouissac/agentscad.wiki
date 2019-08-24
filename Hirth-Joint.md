@@ -1,3 +1,25 @@
+
+# Hirth Joint library
+
+## Prerequisites
+
+For this to work you need to install these repos in `%USERPROFILE%\Documents\OpenSCAD\libraries`
+The folder `libraries` might not exist you have to create it yourself.
+
+Just download as ZIP and unzip in libraries:
+* https://github.com/GillesBouissac/agentscad
+
+The result should be:
+```
+  %USERPROFILE%
+    \__Documents
+       \__ OpenSCAD
+           \__ libraries
+               \__ agentscad
+```
+
+## Tutorial
+
 <table>
 <tr>
 <th>Step</th>
@@ -7,7 +29,7 @@
 <tr>
 <td>Sinusoidal</td>
 <td><pre>
-use &lt;hirthJoint.scad&gt;
+use &lt;agentscad/hirthJoint.scad&gt;
 $fn=100;
 // Sinusoidal profile
 //   Radius:       10 mm
@@ -20,7 +42,7 @@ hirthJointSinus( 10, 21, 1.2 );
 <tr>
 <td>Shoulder</td>
 <td><pre>
-use &lt;hirthJoint.scad&gt;
+use &lt;agentscad/hirthJoint.scad&gt;
 $fn=100;
 // Sinusoidal profile with shoulder
 //   Radius:          10 mm
@@ -34,7 +56,7 @@ hirthJointSinus( 10, 21, 1.2, 2 );
 <tr>
 <td>Inlay</td>
 <td><pre>
-use &lt;hirthJoint.scad&gt;
+use &lt;agentscad/hirthJoint.scad&gt;
 $fn=100;
 // Sinusoidal profile with shoulder and inlay
 //   Radius:          10 mm
@@ -49,7 +71,7 @@ hirthJointSinus( 10, 21, 1.2, 2, 1 );
 <tr>
 <td>Triangle</td>
 <td><pre>
-use &lt;hirthJoint.scad&gt;
+use &lt;agentscad/hirthJoint.scad&gt;
 $fn=100;
 // Triangle profile
 //   Radius:          10 mm
@@ -64,7 +86,7 @@ hirthJointTriangle( 10, 21, 1.2, 1, 1 );
 <tr>
 <td>Rectangle</td>
 <td><pre>
-use &lt;hirthJoint.scad&gt;
+use &lt;agentscad/hirthJoint.scad&gt;
 $fn=100;
 // Rectangle profile
 //   Radius:          10 mm
@@ -79,7 +101,7 @@ hirthJointRectangle( 10, 21, 1.2, 1, 1 );
 <tr>
 <td>Passage</td>
 <td><pre>
-use &lt;hirthJoint.scad&gt;
+use &lt;agentscad/hirthJoint.scad&gt;
 $fn=100;
 // Inlay passage
 //   Radius:          10 mm
