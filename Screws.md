@@ -1,3 +1,24 @@
+# Bolts and Nuts passages
+
+## Prerequisites
+
+For this to work you need to install these repos in `%USERPROFILE%\Documents\OpenSCAD\libraries`
+The folder `libraries` might not exist you have to create it yourself.
+
+Just download as ZIP and unzip in libraries:
+* https://github.com/GillesBouissac/agentscad
+
+The result should be:
+```
+  %USERPROFILE%
+    \__Documents
+       \__ OpenSCAD
+           \__ libraries
+               \__ agentscad
+```
+
+## Tutorial
+
 <table>
 <tr>
 <th>Step</th>
