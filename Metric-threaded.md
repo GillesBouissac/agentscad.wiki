@@ -38,7 +38,6 @@ use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
 
 $fn=50;
-
 screw  = M6();
 mxNutHexagonalThreaded(screw);
 </pre></td>
@@ -51,7 +50,6 @@ use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
 
 $fn=50;
-
 screw  = M6();
 mxNutSquareThreaded(screw);
 </pre></td>
@@ -62,9 +60,9 @@ mxNutSquareThreaded(screw);
 <td><pre>
 use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
-$fn=50;
 
-// Bolt with 10mm thread length
+// M6 bolt with 10mm thread length
+$fn=50;
 screw  = M6();
 mxBoltHexagonalThreaded(screw,10);
 </pre></td>
@@ -75,9 +73,9 @@ mxBoltHexagonalThreaded(screw,10);
 <td><pre>
 use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
-$fn=50;
 
-// Bolt with 20mm thread length
+// M6 bolt with 20mm thread length
+$fn=50;
 screw  = M6();
 mxBoltAllenThreaded(screw,20);
 </pre></td>
