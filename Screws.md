@@ -1,4 +1,4 @@
-# Metric bolts and nuts passages
+# Metric bolts and nuts placeholders
 
 ## Prerequisites
 
