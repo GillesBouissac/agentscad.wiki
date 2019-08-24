@@ -36,7 +36,7 @@ The result should be:
 <td><pre>
 use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
-
+<br>
 $fn=50;
 screw  = M6();
 mxNutHexagonalThreaded(screw);
@@ -48,7 +48,7 @@ mxNutHexagonalThreaded(screw);
 <td><pre>
 use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
-
+<br>
 $fn=50;
 screw  = M6();
 mxNutSquareThreaded(screw);
@@ -60,7 +60,7 @@ mxNutSquareThreaded(screw);
 <td><pre>
 use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
-
+<br>
 // M6 bolt with 10mm thread length
 $fn=50;
 screw  = M6();
@@ -73,7 +73,7 @@ mxBoltHexagonalThreaded(screw,10);
 <td><pre>
 use &lt;agentscad/mx-screw.scad&gt;
 use &lt;agentscad/mx-thread.scad&gt;
-
+<br>
 // M6 bolt with 20mm thread length
 $fn=50;
 screw  = M6();
