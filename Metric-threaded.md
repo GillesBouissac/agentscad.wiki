@@ -81,6 +81,31 @@ mxBoltAllenThreaded(screw,20);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-thread-04-bot-allen.png" width="200"/></td>
 </tr>
-
+<tr>
+<td>Internal Thread alone</td>
+<td><pre>
+use &lt;agentscad/mx-screw.scad&gt;
+use &lt;agentscad/mx-thread.scad&gt;
+<br>
+// M6 bolt with 20mm thread length
+$fn=50;
+screw  = M6();
+mxThreadInternal(screw);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-thread-05-thread-internal.png" width="200"/></td>
+</tr>
+<tr>
+<td>External Thread alone</td>
+<td><pre>
+use &lt;agentscad/mx-screw.scad&gt;
+use &lt;agentscad/mx-thread.scad&gt;
+<br>
+// M6 bolt with 20mm thread length
+$fn=50;
+screw  = M6();
+mxThreadExternal(screw);
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-thread-06-thread-external.png" width="200"/></td>
+</tr>
 </table>
 
