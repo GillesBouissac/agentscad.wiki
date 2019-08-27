@@ -152,7 +152,7 @@ difference() {
     translate( [0,0,-mxGetThreadL(screw)+4] )
         mxNutSquarePassage (screw);
 }
-%mxBoltHexagonal (MClone(screw,12));
+%mxBoltHexagonal (mxClone(screw,12));
 translate( [0,0,-mxGetThreadL(screw)+4] )
     %mxNutSquare (screw);
 </pre></td>
