@@ -111,7 +111,7 @@ $fn=100;
 difference() {
     translate( [0,0,-2] )
         cylinder( r=15, h=4, center=true );
-    hirthJointPassage( 10, 1 );
+    hirthJointPassage( 10, 1.2, 1, 1 );
 }
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-passage.png" width="200"/></td>
