@@ -2,8 +2,6 @@
 
 ## Prerequisites
 
-## Prerequisites
-
 What you need:
   * Install [OpenSCAD](https://www.openscad.org/)
   * Install libraries (see below)
@@ -18,6 +16,8 @@ Just download as ZIP and unzip in libraries:
   * https://github.com/openscad/scad-utils
   * https://github.com/openscad/list-comprehension-demos
   * https://github.com/GillesBouissac/agentscad
+
+The result should be:
 
 ```
   %USERPROFILE%
