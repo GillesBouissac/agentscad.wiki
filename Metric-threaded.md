@@ -13,6 +13,12 @@ Folowing libraries must be installed in `%USERPROFILE%\Documents\OpenSCAD\librar
 The folder `libraries` might not exist you have to create it yourself.
 
 Download as ZIP and unzip in libraries:
+Just download as ZIP and unzip in libraries:
+
+  * https://github.com/openscad/scad-utils
+  * https://github.com/openscad/list-comprehension-demos
+  * https://github.com/GillesBouissac/agentscad
+
 ```
   %USERPROFILE%
     \__Documents
