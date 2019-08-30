@@ -2,6 +2,11 @@
 
 ## Prerequisites
 
+What you need:
+  * Install OpenSCAD
+  * Install libraries (see below)
+  * Create a new file in OpenSCAD and type samples listed here.
+
 For this to work you need to install these repos in `%USERPROFILE%\Documents\OpenSCAD\libraries`
 The folder `libraries` might not exist you have to create it yourself.
 
