@@ -11,6 +11,10 @@ Folowing libraries must be installed in `%USERPROFILE%\Documents\OpenSCAD\librar
 The folder `libraries` might not exist you have to create it yourself.
 
 Download as ZIP and unzip in libraries:
+* https://github.com/GillesBouissac/agentscad
+
+The result should be:
+
 ```
   %USERPROFILE%
     \__Documents
