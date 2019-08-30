@@ -3,7 +3,7 @@
 ## Prerequisites
 
 What you need:
-  * Install OpenSCAD
+  * Install [OpenSCAD](https://www.openscad.org/)
   * Install libraries (see below)
   * Create a new file in OpenSCAD and type samples listed here.
 
