@@ -7,10 +7,10 @@ What you need:
   * Install libraries (see below)
   * Create a new file in OpenSCAD and type samples listed here.
 
-For this to work you need to install these repos in `%USERPROFILE%\Documents\OpenSCAD\libraries`
+Folowing libraries must be installed in `%USERPROFILE%\Documents\OpenSCAD\libraries`
 The folder `libraries` might not exist you have to create it yourself.
 
-Just download as ZIP and unzip in libraries:
+Download as ZIP and unzip in libraries:
 * https://github.com/openscad/scad-utils
 * https://github.com/GillesBouissac/agentscad
 
