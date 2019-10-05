@@ -11,3 +11,7 @@
 ## [[Tutorial for hirthJoint|Hirth Joint]]
 
 [[img/panel-hirth-joint.png|Hirth Joint panel|]]
+
+## [[Tutorial for glue shapes|Glue shapes]]
+
+[[img/panel-glue.png|Glue shapes|]]
