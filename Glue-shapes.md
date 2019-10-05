@@ -1,4 +1,4 @@
-# Glue library
+# Glue shapes library
 
 ## Prerequisites
 
