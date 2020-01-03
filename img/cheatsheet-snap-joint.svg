@@ -10,9 +10,9 @@
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="332.75702mm"
-   height="244.06682mm"
-   viewBox="0 0 332.75702 244.06682"
+   width="200.30096mm"
+   height="455.69238mm"
+   viewBox="0 0 200.30096 455.69239"
    version="1.1"
    id="svg8"
    inkscape:version="0.92.2 (5c3e80d, 2017-08-06)"
@@ -595,9 +595,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="2.1747757"
-     inkscape:cx="403.43693"
-     inkscape:cy="686.37723"
+     inkscape:zoom="0.76889932"
+     inkscape:cx="1038.0196"
+     inkscape:cy="642.45939"
      inkscape:document-units="mm"
      inkscape:current-layer="layer2"
      showgrid="true"
@@ -616,8 +616,8 @@
        type="xygrid"
        id="grid4504"
        dotted="false"
-       originx="87.371529"
-       originy="26.368916" />
+       originx="25.904313"
+       originy="237.99449" />
   </sodipodi:namedview>
   <metadata
      id="metadata5">
@@ -635,18 +635,18 @@
      inkscape:label="Main"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(87.371527,-79.302083)"
+     transform="translate(25.904312,-79.302083)"
      style="display:inline">
     <circle
        r="39.425812"
-       cy="257.09116"
-       cx="-34.735516"
+       cy="254.3383"
+       cx="73.313957"
        id="circle3238"
        style="display:inline;opacity:1;fill:#ffd5d5;fill-opacity:1;stroke:#000000;stroke-width:0.10000001;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        inkscape:transform-center-y="-3.0881874e-006"
        inkscape:transform-center-x="3.6818528e-006"
-       d="M 220.77411,276.62382 167.31058,290.94933 152.98507,237.4858 206.4486,223.16029 Z"
+       d="M 105.49839,488.24937 52.034864,502.57488 37.709355,449.11135 91.172884,434.78584 Z"
        inkscape:randomized="0"
        inkscape:rounded="0"
        inkscape:flatsided="true"
@@ -654,8 +654,8 @@
        sodipodi:arg1="0.52359878"
        sodipodi:r2="27.674761"
        sodipodi:r1="39.13802"
-       sodipodi:cy="257.05481"
-       sodipodi:cx="186.87959"
+       sodipodi:cy="468.68036"
+       sodipodi:cx="71.603874"
        sodipodi:sides="4"
        id="path3236"
        style="opacity:1;fill:#ffd5d5;fill-opacity:1;stroke:#000000;stroke-width:0.09999999;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
@@ -665,8 +665,8 @@
        style="display:inline;opacity:1;fill:#ffd5d5;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path139349"
        sodipodi:sides="7"
-       sodipodi:cx="71.342537"
-       sodipodi:cy="257.19135"
+       sodipodi:cx="73.407173"
+       sodipodi:cy="363.17618"
        sodipodi:r1="39.357094"
        sodipodi:r2="35.459511"
        sodipodi:arg1="0.78539816"
@@ -674,7 +674,7 @@
        inkscape:flatsided="true"
        inkscape:rounded="0"
        inkscape:randomized="0"
-       d="m 99.172205,285.02101 -32.236264,11.27996 -28.918008,-18.17039 -3.823901,-33.93806 24.149681,-24.14968 33.93806,3.8239 18.170387,28.91801 z"
+       d="m 101.23684,391.00585 -32.236263,11.27995 -28.918008,-18.17039 -3.823901,-33.93806 24.149681,-24.14968 33.93806,3.8239 18.170391,28.91801 z"
        inkscape:transform-center-x="-0.98054876"
        inkscape:transform-center-y="0.98054662" />
     <path
@@ -721,13 +721,13 @@
        sodipodi:nodetypes="ccccccccccccc" />
     <circle
        r="39.425812"
-       cy="257.19968"
-       cx="71.309334"
+       cy="363.18451"
+       cx="73.37397"
        id="circle144291"
        style="display:inline;opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.4;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m -22.07252,232.75706 a 1.2914687,1.2914687 0 0 0 -1.745921,0.53711 1.2914687,1.2914687 0 0 0 -0.06739,0.15494 l -12.080853,22.82774 2.249021,1.19022 12.039519,-22.74964 a 1.2914687,1.2914687 0 0 0 0.142958,-0.21492 1.2914687,1.2914687 0 0 0 -0.537355,-1.74546 z"
+       d="m 85.976953,230.00421 a 1.2914687,1.2914687 0 0 0 -1.745921,0.53711 1.2914687,1.2914687 0 0 0 -0.06739,0.15494 l -12.080853,22.82774 2.249021,1.19022 12.039519,-22.74964 a 1.2914687,1.2914687 0 0 0 0.142958,-0.21492 1.2914687,1.2914687 0 0 0 -0.537355,-1.74546 z"
        id="rect153311"
        inkscape:connector-curvature="0"
        inkscape:transform-center-x="-6.2116618"
@@ -737,11 +737,11 @@
        inkscape:transform-center-x="-5.0664229"
        inkscape:connector-curvature="0"
        id="path153316"
-       d="m -24.336538,282.04092 a 1.2914687,1.2914687 0 0 0 0.689233,-1.69165 1.2914687,1.2914687 0 0 0 -0.0773,-0.15024 l -10.026781,-23.80161 -2.344966,0.98786 9.99248,23.72017 a 1.2914687,1.2914687 0 0 0 0.0759,0.24671 1.2914687,1.2914687 0 0 0 1.691451,0.68876 z"
+       d="m 83.712935,279.28807 a 1.2914687,1.2914687 0 0 0 0.689233,-1.69165 1.2914687,1.2914687 0 0 0 -0.0773,-0.15024 l -10.026781,-23.80161 -2.344966,0.98786 9.99248,23.72017 a 1.2914687,1.2914687 0 0 0 0.0759,0.24671 1.2914687,1.2914687 0 0 0 1.691451,0.68876 z"
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m -62.18694,257.05133 a 1.2914687,1.2914687 0 0 0 1.302719,1.28048 1.2914687,1.2914687 0 0 0 0.168346,-0.0144 l 25.826364,-0.22748 -0.02241,-2.54445 -25.738012,0.2267 a 1.2914687,1.2914687 0 0 0 -0.257037,-0.0236 1.2914687,1.2914687 0 0 0 -1.279973,1.30272 z"
+       d="m 45.862533,254.29848 a 1.2914687,1.2914687 0 0 0 1.302719,1.28048 1.2914687,1.2914687 0 0 0 0.168346,-0.0144 l 25.826364,-0.22748 -0.02241,-2.54445 -25.738012,0.2267 a 1.2914687,1.2914687 0 0 0 -0.257037,-0.0236 1.2914687,1.2914687 0 0 0 -1.279973,1.30272 z"
        id="path153318"
        inkscape:connector-curvature="0"
        inkscape:transform-center-x="13.650632"
@@ -751,11 +751,11 @@
        inkscape:transform-center-x="-7.0167021"
        inkscape:connector-curvature="0"
        id="path153320"
-       d="m 86.230762,233.7062 a 1.2914687,1.2914687 0 0 0 -1.77904,0.41445 1.2914687,1.2914687 0 0 0 -0.078,0.14988 l -13.638487,21.93273 2.16085,1.34368 13.591807,-21.85769 a 1.2914687,1.2914687 0 0 0 0.15755,-0.20447 1.2914687,1.2914687 0 0 0 -0.41471,-1.77859 z"
+       d="m 88.295401,339.69103 a 1.2914687,1.2914687 0 0 0 -1.77904,0.41445 1.2914687,1.2914687 0 0 0 -0.078,0.14988 l -13.638487,21.93273 2.16085,1.34368 13.591807,-21.85769 a 1.2914687,1.2914687 0 0 0 0.15755,-0.20447 1.2914687,1.2914687 0 0 0 -0.41471,-1.77859 z"
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 98.926122,254.05368 a 1.2914687,1.2914687 0 0 0 -1.41963,-1.14953 1.2914687,1.2914687 0 0 0 -0.16618,0.0305 l -25.685277,2.70549 0.26656,2.53056 25.597377,-2.69626 a 1.2914687,1.2914687 0 0 0 0.25813,-10e-4 1.2914687,1.2914687 0 0 0 1.14901,-1.41956 z"
+       d="m 100.99076,360.03851 a 1.2914687,1.2914687 0 0 0 -1.419629,-1.14953 1.2914687,1.2914687 0 0 0 -0.16618,0.0305 l -25.685277,2.70549 0.26656,2.53056 25.597377,-2.69626 a 1.2914687,1.2914687 0 0 0 0.25813,-10e-4 1.2914687,1.2914687 0 0 0 1.149009,-1.41956 z"
        id="path153322"
        inkscape:connector-curvature="0"
        inkscape:transform-center-x="-13.523132"
@@ -765,11 +765,11 @@
        inkscape:transform-center-x="-9.2630081"
        inkscape:connector-curvature="0"
        id="path153324"
-       d="m 90.840922,276.39757 a 1.2914687,1.2914687 0 0 0 0.0189,-1.82659 1.2914687,1.2914687 0 0 0 -0.12713,-0.11128 l -18.076037,-18.44749 -1.81748,1.78089 18.014207,18.38435 a 1.2914687,1.2914687 0 0 0 0.16113,0.20166 1.2914687,1.2914687 0 0 0 1.82621,0.0186 z"
+       d="m 92.905561,382.3824 a 1.2914687,1.2914687 0 0 0 0.0189,-1.82659 1.2914687,1.2914687 0 0 0 -0.12713,-0.11128 l -18.076037,-18.44749 -1.81748,1.78089 18.014207,18.38435 a 1.2914687,1.2914687 0 0 0 0.16113,0.20166 1.2914687,1.2914687 0 0 0 1.82621,0.0186 z"
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 68.590055,283.97633 a 1.2914687,1.2914687 0 0 0 1.43144,-1.13481 1.2914687,1.2914687 0 0 0 0.006,-0.16883 l 2.96103,-25.65707 -2.52779,-0.29172 -2.95086,25.56929 a 1.2914687,1.2914687 0 0 0 -0.0553,0.25213 1.2914687,1.2914687 0 0 0 1.1348,1.43094 z"
+       d="m 70.654694,389.96116 a 1.2914687,1.2914687 0 0 0 1.43144,-1.13481 1.2914687,1.2914687 0 0 0 0.006,-0.16883 l 2.96103,-25.65707 -2.52779,-0.29172 -2.95086,25.56929 a 1.2914687,1.2914687 0 0 0 -0.0553,0.25213 1.2914687,1.2914687 0 0 0 1.1348,1.43094 z"
        id="path153326"
        inkscape:connector-curvature="0"
        inkscape:transform-center-x="1.5536954"
@@ -779,11 +779,11 @@
        inkscape:transform-center-x="11.289053"
        inkscape:connector-curvature="0"
        id="path153328"
-       d="m 48.746246,271.5303 a 1.2914687,1.2914687 0 0 0 1.78406,0.39235 1.2914687,1.2914687 0 0 0 0.13464,-0.10204 l 21.756569,-13.91778 -1.37122,-2.1435 -21.682099,13.8702 a 1.2914687,1.2914687 0 0 0 -0.23036,0.11646 1.2914687,1.2914687 0 0 0 -0.39197,1.78374 z"
+       d="m 50.810885,377.51513 a 1.2914687,1.2914687 0 0 0 1.78406,0.39235 1.2914687,1.2914687 0 0 0 0.13464,-0.10204 l 21.756569,-13.91778 -1.37122,-2.1435 -21.682099,13.8702 a 1.2914687,1.2914687 0 0 0 -0.23036,0.11646 1.2914687,1.2914687 0 0 0 -0.39197,1.78374 z"
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 45.872556,248.22745 a 1.2914687,1.2914687 0 0 0 0.81959,1.63251 1.2914687,1.2914687 0 0 0 0.16407,0.0402 l 24.516759,8.1229 0.80028,-2.41545 -24.432889,-8.09506 a 1.2914687,1.2914687 0 0 0 -0.23559,-0.10548 1.2914687,1.2914687 0 0 0 -1.63202,0.81968 z"
+       d="m 47.937195,354.21228 a 1.2914687,1.2914687 0 0 0 0.81959,1.63251 1.2914687,1.2914687 0 0 0 0.16407,0.0402 l 24.516759,8.1229 0.80028,-2.41545 -24.432889,-8.09506 a 1.2914687,1.2914687 0 0 0 -0.23559,-0.10548 1.2914687,1.2914687 0 0 0 -1.63202,0.81968 z"
        id="path153330"
        inkscape:connector-curvature="0"
        inkscape:transform-center-x="12.780922"
@@ -793,13 +793,13 @@
        inkscape:transform-center-x="4.6330787"
        inkscape:connector-curvature="0"
        id="path153332"
-       d="m 62.110515,231.32869 a 1.2914687,1.2914687 0 0 0 -0.74818,1.66645 1.2914687,1.2914687 0 0 0 0.0725,0.1526 l 9.18484,24.139 2.37823,-0.90492 -9.15347,-24.05639 a 1.2914687,1.2914687 0 0 0 -0.067,-0.24928 1.2914687,1.2914687 0 0 0 -1.66621,-0.74775 z"
+       d="m 64.175154,337.31352 a 1.2914687,1.2914687 0 0 0 -0.74818,1.66645 1.2914687,1.2914687 0 0 0 0.0725,0.1526 l 9.18484,24.139 2.37823,-0.90492 -9.15347,-24.05639 a 1.2914687,1.2914687 0 0 0 -0.067,-0.24928 1.2914687,1.2914687 0 0 0 -1.66621,-0.74775 z"
        style="display:inline;opacity:1;fill:#b3b3b3;fill-opacity:1;stroke:none;stroke-width:0.09999998;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <circle
        style="display:inline;opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.4;stroke-dashoffset:0;stroke-opacity:1"
        id="circle177823"
-       cx="187.0424"
-       cy="257.19968"
+       cx="71.766685"
+       cy="468.82523"
        r="39.425812" />
   </g>
   <g
@@ -807,18 +807,18 @@
      id="layer2"
      inkscape:label="Labels"
      style="display:inline"
-     transform="translate(87.371527,7.6979167)">
+     transform="translate(25.904312,7.6979167)">
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="-187.31766"
-       y="93.776207"
+       x="-109.27094"
+       y="168.54904"
        id="text1165"
        transform="rotate(-45.23218)"><tspan
          sodipodi:role="line"
          id="tspan1163"
-         x="-187.31766"
-         y="93.776207"
+         x="-109.27094"
+         y="168.54904"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointR(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
    id="tspan166347">radius</tspan></tspan></text>
@@ -851,13 +851,13 @@
    id="tspan190582">thickness</tspan></tspan></text>
     <text
        id="text11877"
-       y="221.84059"
-       x="-57.726116"
+       y="219.08774"
+       x="50.323357"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="221.84059"
-         x="-57.726116"
+         y="219.08774"
+         x="50.323357"
          id="tspan11875"
          sodipodi:role="line">getSnapJointLeaves(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
@@ -891,13 +891,13 @@
    id="tspan190584">hook_h</tspan></tspan></text>
     <text
        id="text11893"
-       y="225.75981"
-       x="-57.726116"
+       y="223.00696"
+       x="50.323357"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="225.75981"
-         x="-57.726116"
+         y="223.00696"
+         x="50.323357"
          id="tspan11891"
          sodipodi:role="line">getSnapJointHasSpring(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
@@ -905,26 +905,26 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="-17.27663"
-       y="49.246082"
+       x="-16.06003"
+       y="49.367741"
        id="text11897"><tspan
          sodipodi:role="line"
          id="tspan11895"
-         x="-17.27663"
-         y="49.246082"
+         x="-16.06003"
+         y="49.367741"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointSpringW(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
    id="tspan190588">spring_w</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="-38.253513"
-       y="139.59193"
+       x="69.795959"
+       y="136.83908"
        id="text11905"><tspan
          sodipodi:role="line"
          id="tspan11903"
-         x="-38.253513"
-         y="139.59193"
+         x="69.795959"
+         y="136.83908"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointCutterW(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
    id="tspan188579">cutwidth</tspan></tspan></text>
@@ -943,13 +943,13 @@
    id="tspan188573">cutdistance</tspan></tspan></text>
     <text
        id="text49787"
-       y="22.037783"
-       x="141.02055"
+       y="27.512486"
+       x="136.03249"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="22.037783"
-         x="141.02055"
+         y="27.512486"
+         x="136.03249"
          id="tspan49785"
          sodipodi:role="line">getSnapJointVGap(j)</tspan></text>
     <text
@@ -1015,7 +1015,7 @@
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#Arrow2Lstart);marker-end:url(#Arrow2Lend)"
-       d="m -34.871341,169.90952 -27.185572,28.67742"
+       d="M 73.178132,167.15667 45.99256,195.83409"
        id="path853"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1218,17 +1218,17 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path139341"
-       d="m -34.853258,127.38422 0.03306,85.06956"
+       d="m 73.196215,124.63137 0.03306,85.06956"
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 7.6980524,169.90247 -85.0695604,0.0331"
+       d="m 115.74753,167.14962 -85.069565,0.0331"
        id="path140303"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="M 92.407082,137.0063 71.681205,169.97183"
+       d="M 94.471721,242.99113 73.745844,275.95666"
        id="path153297"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1236,11 +1236,11 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path153299"
-       d="m 110.30863,165.85336 -38.627425,4.11847"
+       d="m 112.37327,271.83819 -38.627426,4.11847"
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="M 99.363112,197.97385 71.681205,169.97183"
+       d="M 101.42775,303.95868 73.745844,275.95666"
        id="path153301"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1248,11 +1248,11 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path153303"
-       d="m 67.038035,209.22625 4.64317,-39.25442"
+       d="m 69.102674,315.21108 4.64317,-39.25442"
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="M 37.986389,191.22241 71.681205,169.97183"
+       d="M 40.051028,297.20724 73.745844,275.95666"
        id="path153305"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1260,11 +1260,11 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path153307"
-       d="m 34.099203,157.26062 37.582002,12.71121"
+       d="m 36.163842,263.24545 37.582002,12.71121"
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 58.343005,133.2214 13.3382,36.75043"
+       d="m 60.407644,239.20623 13.3382,36.75043"
        id="path153309"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1272,48 +1272,48 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path140629"
-       d="M 71.480405,169.80723 46.182066,200.51548"
+       d="M 73.545044,275.79206 48.246705,306.50031"
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker140633);marker-end:url(#marker140637)" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="169.22113"
-       y="-16.017788"
+       x="260.3248"
+       y="38.177879"
        id="text11873"
        transform="rotate(58.136459)"><tspan
          sodipodi:role="line"
          id="tspan11871"
-         x="169.22113"
-         y="-16.017788"
+         x="260.3248"
+         y="38.177879"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointW(j)</tspan></text>
     <path
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path146969"
-       d="M 104.68242,129.12961 88.355212,139.28346"
+       d="M 106.74706,235.11444 90.419851,245.26829"
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 122.61447,158.35441 -15.53155,9.39436"
+       d="m 124.67911,264.33924 -15.53155,9.39436"
        id="path146977"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker147813);marker-end:url(#marker147983)"
-       d="m 99.278942,132.62316 18.475658,28.5293"
+       d="m 101.34358,238.60799 18.47566,28.5293"
        id="path147643"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="45.969604"
-       y="221.84059"
+       x="48.034245"
+       y="327.82544"
        id="text155025"><tspan
          sodipodi:role="line"
          id="tspan155023"
-         x="45.969604"
-         y="221.84059"
+         x="48.034245"
+         y="327.82544"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointLeaves(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
    id="tspan188569">leaves</tspan> = 7</tspan></text>
@@ -1337,7 +1337,7 @@
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker155537);marker-end:url(#marker155707)" />
     <g
        id="g190576"
-       transform="rotate(-129.05874,-20.941948,149.38124)">
+       transform="rotate(-129.05874,32.427133,122.27032)">
       <path
          style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
          d="m -21.879183,143.65083 5.32002,12.55363"
@@ -1360,13 +1360,13 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="-57.726116"
-       y="217.46674"
+       x="50.323357"
+       y="214.71388"
        id="text172501"><tspan
          sodipodi:role="line"
          id="tspan172499"
-         x="-57.726116"
-         y="217.46674"
+         x="50.323357"
+         y="214.71388"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointIsPolygon(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
    id="tspan1237">false</tspan></tspan></text>
@@ -1374,47 +1374,47 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path177843"
-       d="m 206.70457,135.83988 -19.29029,34.13195"
+       d="m 91.428859,347.46544 -19.29029,34.13195"
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path177847"
-       d="M 220.92827,189.80894 187.41428,169.97183"
+       d="M 105.65256,401.4345 72.138569,381.59739"
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 167.03684,203.77001 20.37744,-33.79818"
+       d="m 51.761129,415.39557 20.37744,-33.79818"
        id="path177849"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 152.97263,150.62102 34.44165,19.35081"
+       d="m 37.696919,362.24658 34.44165,19.35081"
        id="path177853"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker187045);marker-end:url(#marker187215)"
-       d="m 187.21348,169.80723 -35.16801,19.04409"
+       d="m 71.937769,381.43279 -35.16801,19.04409"
        id="path177857"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <text
        transform="rotate(71.989881)"
        id="text177867"
-       y="-162.10915"
-       x="209.77327"
+       y="12.949718"
+       x="375.38809"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="-162.10915"
-         x="209.77327"
+         y="12.949718"
+         x="375.38809"
          id="tspan177865"
          sodipodi:role="line">getSnapJointW(j)</tspan></text>
     <path
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 221.46563,132.3231 -18.60692,4.84357"
+       d="m 106.18992,343.94866 -18.606921,4.84357"
        id="path177869"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
@@ -1422,17 +1422,17 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path177873"
-       d="m 213.21753,134.59709 15.87365,52.75486"
+       d="m 97.941819,346.22265 15.873651,52.75486"
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#marker182721);marker-end:url(#marker182891)" />
     <text
        id="text180389"
-       y="221.84059"
-       x="158.77861"
+       y="433.46616"
+       x="43.502899"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="221.84059"
-         x="158.77861"
+         y="433.46616"
+         x="43.502899"
          id="tspan180387"
          sodipodi:role="line">getSnapJointLeaves(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
@@ -1441,30 +1441,30 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path182551"
-       d="m 235.3729,185.70905 -18.60692,4.84357"
+       d="m 120.09719,397.33461 -18.60692,4.84357"
        style="display:inline;fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="45.969604"
-       y="225.75981"
+       x="48.034245"
+       y="331.74466"
        id="text188547"><tspan
          sodipodi:role="line"
          id="tspan188545"
-         x="45.969604"
-         y="225.75981"
+         x="48.034245"
+         y="331.74466"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointHasSpring(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
    id="tspan188571">springs</tspan> = true</tspan></text>
     <text
        id="text188551"
-       y="225.75981"
-       x="158.77861"
+       y="437.38538"
+       x="43.502899"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="225.75981"
-         x="158.77861"
+         y="437.38538"
+         x="43.502899"
          id="tspan188549"
          sodipodi:role="line">getSnapJointHasSpring(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
@@ -1472,13 +1472,13 @@
     <text
        transform="rotate(-48.947425)"
        id="text188557"
-       y="164.48903"
-       x="-130.29346"
+       y="235.65166"
+       x="-208.86143"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="164.48903"
-         x="-130.29346"
+         y="235.65166"
+         x="-208.86143"
          id="tspan188555"
          sodipodi:role="line">getSnapJointR(j) = <tspan
    id="tspan188553"
@@ -1486,26 +1486,26 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="42.126041"
-       y="236.62309"
+       x="-159.22574"
+       y="369.02902"
        id="text188563"
        transform="rotate(-28.093863)"><tspan
          sodipodi:role="line"
          id="tspan188561"
-         x="42.126041"
-         y="236.62309"
+         x="-159.22574"
+         y="369.02902"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointR(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
    id="tspan188559">radius</tspan></tspan></text>
     <text
        id="text1517"
-       y="217.46674"
-       x="45.969604"
+       y="323.45157"
+       x="48.034245"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"><tspan
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332"
-         y="217.46674"
-         x="45.969604"
+         y="323.45157"
+         x="48.034245"
          id="tspan1515"
          sodipodi:role="line">getSnapJointIsPolygon(j) = <tspan
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start"
@@ -1513,13 +1513,13 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="158.77861"
-       y="217.46674"
+       x="43.502899"
+       y="429.09229"
        id="text1525"><tspan
          sodipodi:role="line"
          id="tspan1523"
-         x="158.77861"
-         y="217.46674"
+         x="43.502899"
+         y="429.09229"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointIsPolygon(j) = <tspan
    id="tspan1521"
    style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start">true</tspan></tspan></text>
@@ -1538,17 +1538,17 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="-19.564634"
-       y="17.697979"
+       x="-15.914833"
+       y="11.979957"
        id="text3229"><tspan
          sodipodi:role="line"
          id="tspan3227"
-         x="-19.564634"
-         y="17.697979"
+         x="-15.914833"
+         y="11.979957"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">getSnapJointDH(j)</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.8, 0.2, 0.1, 0.2;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 110.30863,165.85336 -38.627425,4.11847"
+       d="m 112.37327,271.83819 -38.627426,4.11847"
        id="path3240"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc"
