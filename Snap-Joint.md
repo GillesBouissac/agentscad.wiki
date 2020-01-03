@@ -9,6 +9,7 @@
 
 ![Snap Joint Cheat Sheet](https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/cheatsheet-snap-joint.svg)
 
+
 ## Tutorial
 
 <table>
