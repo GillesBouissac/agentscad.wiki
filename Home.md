@@ -39,11 +39,11 @@ The result should be:
 
 [[img/panel-hirth-joint.png|Hirth Joint panel|]]
 
-## [[Tutorial for glue shapes|Glue shapes]]
-
-[[img/panel-glue.png|Glue shapes|]]
-
 ## [[Tutorial for snap joint|Snap Joint]]
 
 [[img/panel-snap-joint.png|Snap Joint|]]
+
+## [[Tutorial for glue shapes|Glue shapes]]
+
+[[img/panel-glue.png|Glue shapes|]]
 
