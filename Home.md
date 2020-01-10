@@ -10,7 +10,7 @@ What you need:
 Libraries listed above must be installed in `%USERPROFILE%\Documents\OpenSCAD\libraries`
 The folder `libraries` might not exist you have to create it yourself.
 
-Download as ZIP and unzip in libraries:
+Download as ZIP and unzip in `libraries` folder:
   * https://github.com/openscad/scad-utils
   * https://github.com/openscad/list-comprehension-demos
   * https://github.com/GillesBouissac/agentscad
