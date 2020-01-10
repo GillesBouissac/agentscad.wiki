@@ -7,7 +7,7 @@ What you need:
   * Install libraries (see below)
   * Create a new file in OpenSCAD and type samples listed here.
 
-Folowing libraries must be installed in `%USERPROFILE%\Documents\OpenSCAD\libraries`
+Libraries listed above must be installed in `%USERPROFILE%\Documents\OpenSCAD\libraries`
 The folder `libraries` might not exist you have to create it yourself.
 
 Download as ZIP and unzip in libraries:
