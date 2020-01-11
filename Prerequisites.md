@@ -1,7 +1,7 @@
 What you need to use agentscad:
   * Install [OpenSCAD](https://www.openscad.org/)
   * Install libraries (see below)
-  * Create a new file in OpenSCAD and type samples listed here.
+  * Create a new file in OpenSCAD and begin using APIs.
 
 Libraries listed above must be installed in `%USERPROFILE%\Documents\OpenSCAD\libraries`
 The folder `libraries` might not exist you have to create it yourself.
