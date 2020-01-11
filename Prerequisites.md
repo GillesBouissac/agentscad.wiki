@@ -1,5 +1,3 @@
-## Prerequisites
-
 What you need:
   * Install [OpenSCAD](https://www.openscad.org/)
   * Install libraries (see below)
