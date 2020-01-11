@@ -3,7 +3,7 @@
 
 ## Prerequisites
 
-[[See instructions here|Home]]
+[[See instructions here|Prerequisites]]
 
 ## Tutorial
 
