@@ -69,7 +69,7 @@ meshPolyhedron ( flat );
     <td><pre>
 ...
 // Draw the image resized
-// preserves aspect ratio is on, these 3 method gives same result:
+// preserves aspect ratio is on, these calls gives same result:
 // canvas     = drawImage ( penguin, empty, size=[40,40] );
 // canvas     = drawImage ( penguin, empty, size=[40,undef] );
 // canvas     = drawImage ( penguin, empty, size=[40,&lt;any number&gt;] );
