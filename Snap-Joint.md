@@ -16,11 +16,10 @@
 <tr>
 <th>Step</th>
 <th>Code</th>
-<th>Result</th>
 </tr>
 
 <tr>
-    <td>Internal</td>
+    <td rowspan="2">Internal</td>
     <td><pre>
 use &lt;agentscad/snap-joint.scad&gt;
 $fn=100;
@@ -32,11 +31,13 @@ snapJoint(joint);
 
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-01-int.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-01-int.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>External</td>
+    <td rowspan="2">External</td>
     <td><pre>
 // Same with external part
 //   copy of internal one
@@ -48,11 +49,13 @@ snapJoint(joint_e);
 
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-02-int-ext.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-02-int-ext.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Gap</td>
+    <td rowspan="2">Gap</td>
     <td><pre>
 // Change gap between int and ext
 //   with $gap
@@ -65,11 +68,13 @@ joint_e = newSnapCircleExt ( source=joint );
 snapJoint(joint_e);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-03-gap.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-03-gap.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Springs</td>
+    <td rowspan="2">Springs</td>
     <td><pre>
 // Activates springs on internal part
 // Defaults to 5 leaves
@@ -80,11 +85,13 @@ joint_e = newSnapCircleExt ( source=joint );
 snapJoint(joint_e);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-04-cut.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-04-cut.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Polygon</td>
+    <td rowspan="2">Polygon</td>
     <td><pre>
 // Makes a polygonal joint
 // Defaults to 5 edges/leaves
@@ -95,11 +102,13 @@ joint_e = newSnapPolygonExt(source=joint);
 snapJoint(joint_e);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-05-poly-5.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-05-poly-5.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Polygon 4</td>
+    <td rowspan="2">Polygon 4</td>
     <td><pre>
 // Makes a polygonal joint
 // Forces 4 edges/leaves
@@ -112,11 +121,13 @@ joint_e = newSnapPolygonExt(source=joint);
 snapJoint(joint_e);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-06-poly-4.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-06-poly-4.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>One Time Joint</td>
+    <td rowspan="2">One Time Joint</td>
     <td><pre>
 // Activates springs on external
 //   part which makes a one time
@@ -130,11 +141,13 @@ joint_e = newSnapCircleExt (
 snapJoint(joint_e);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-07-cut-ext.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-07-cut-ext.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Height/Thickness</td>
+    <td rowspan="2">Height/Thickness</td>
     <td><pre>
 // Tunes joint height/thickness
 
@@ -145,11 +158,13 @@ joint   = newSnapCircleInt (
 snapJoint(joint);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-08-height-thickness.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-08-height-thickness.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Hook</td>
+    <td rowspan="2">Hook</td>
     <td><pre>
 // Tunes hook height/width
 
@@ -161,11 +176,13 @@ joint   = newSnapCircleInt (
 snapJoint(joint);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-09-hook.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-09-hook.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Spring w</td>
+    <td rowspan="2">Spring w</td>
     <td><pre>
 // Tunes spring width
 
@@ -178,11 +195,13 @@ joint   = newSnapCircleInt (
 snapJoint(joint);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-10-spring_w.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-10-spring_w.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Spring a</td>
+    <td rowspan="2">Spring a</td>
     <td><pre>
 // Tunes spring inclinaison angle
 
@@ -196,11 +215,13 @@ joint   = newSnapCircleInt (
 snapJoint(joint);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-11-spring_a.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-11-spring_a.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Cut</td>
+    <td rowspan="2">Cut</td>
     <td><pre>
 // Tunes cutter width/distance
 
@@ -212,7 +233,9 @@ joint   = newSnapCircleInt (
 snapJoint(joint);
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-12-cut-prms.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-12-cut-prms.png" width="200"/></td>
 </tr>
 
 </table>
