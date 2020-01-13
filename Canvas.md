@@ -23,7 +23,7 @@
 Use <a href="https://github.com/JustinSDK/img2gray">img2gray</a> to convert your image to a scad file:
 $ pip install opencv-python
 $ python img2gray.py <a href="http://clipart-library.com/clipart/709738.htm">clipart-library-pinguin.jpg</a> clipart-library-pinguin.scad
-</br>
+The output scad file contains a single function derived from the file name: <pre>levels_clipartlibrarypinguin()</pre>
 Then in a new file, import required libraries before we start:
 </br>
 use &lt;agentscad/extensions.scad&gt;
