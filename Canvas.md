@@ -72,9 +72,11 @@ meshPolyhedron ( flat );
 // preserves aspect ratio is on, these 3 method gives same result:
 // canvas     = drawImage ( pinguin, empty, size=[40,40] );
 // canvas     = drawImage ( pinguin, empty, size=[40,undef] );
+// canvas     = drawImage ( pinguin, empty, size=[40,&lt;any number&gt;] );
 // canvas     = drawImage ( pinguin, empty, size=[40] );
-// canvas     = drawImage ( pinguin, empty, size=[undef,40] );
-canvas     = drawImage ( pinguin, empty, size=[40,40] );
+// canvas     = drawImage ( pinguin, empty, size=[&lt;any number&gt;,40] );
+// The missing or incorrect value is ignored and recomputed
+canvas     = drawImage ( pinguin, empty, size=[150,40] );
 ...
 </pre>
     </td>
@@ -84,7 +86,7 @@ canvas     = drawImage ( pinguin, empty, size=[40,40] );
 </tr>
 
 <tr>
-    <td rowspan="2">Aspect Ratio</td>
+    <td rowspan="2">Ratio</td>
     <td><pre>
 ...
 // Draw the image resized, preserve aspect ratio is off
