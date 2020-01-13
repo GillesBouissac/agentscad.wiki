@@ -88,8 +88,6 @@ canvas     = drawImage ( pinguin, empty, size=[150,40], preserve=false );
     <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-04-aspect-ratio.png" width="200"/></td>
 </tr>
 
-</table>
-
 <tr>
     <td>Move</td>
     <td><pre>
