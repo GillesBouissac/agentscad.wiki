@@ -1,0 +1,214 @@
+
+# Canvas and Lithophane library
+
+## Prerequisites
+
+[[See instructions here|Prerequisites]]
+
+## Cheat Sheet
+
+![Canvas Sheet](https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/cheatsheet-canvas.svg)
+
+## Tutorial
+
+<table>
+<tr>
+<th>Step</th>
+<th>Code</th>
+<th>Result</th>
+</tr>
+
+<tr>
+    <td>Prepare</td>
+    <td><pre>
+Use [img2gray](https://github.com/JustinSDK/img2gray) to convert your image to a scad file:
+> pip install opencv-python
+> python img2gray.py <myimage> <myimage>.scad
+
+In a new file, import required libraries:
+use &lt;agentscad/extensions.scad&gt;
+use &lt;agentscad/mesh.scad&gt;
+use &lt;agentscad/canvas.scad&gt;
+
+// We use $fn for number of pixels to be able to have fast rendering
+//   during design. We can set $fn to higher value for final rendering.
+$fn=50;
+
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Flat</td>
+    <td><pre>
+// Creates an empty canvas with dimension and number of pixels
+empty      = newCanvas( [200,100], [2*$fn,$fn] );
+// Load image levels
+pinguin    = levels_clipartlibrarypinguin();
+// Draw the image in the canvas
+canvas     = drawImage ( pinguin, empty );
+// Makes a 3D mesh with canvas
+flat       = canvas2mesh( canvas );
+
+// Render the mesh
+meshPolyhedron ( flat );
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-02-simple-flat.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Resize</td>
+    <td><pre>
+...
+// Draw the image resized
+// preserves aspect ratio is on, these 3 method gives same result:
+// canvas     = drawImage ( pinguin, empty, size=[40,40] );
+// canvas     = drawImage ( pinguin, empty, size=[40,undef] );
+// canvas     = drawImage ( pinguin, empty, size=[40] );
+// canvas     = drawImage ( pinguin, empty, size=[undef,40] );
+canvas     = drawImage ( pinguin, empty, size=[40,40] );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-03-resize.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Aspect Ratio</td>
+    <td><pre>
+...
+// Draw the image resized, preserve aspect ratio is off
+// Now the image is squashed to fit the dimension specified
+canvas     = drawImage ( pinguin, empty, size=[150,40], preserve=false );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-04-aspect-ratio.png" width="200"/></td>
+</tr>
+
+</table>
+
+<tr>
+    <td>Move</td>
+    <td><pre>
+...
+// Draw the image resized, preserve aspect ratio is off
+// Now the image is squashed to fit the dimension specified
+canvas     = drawImage ( pinguin, empty, size=[40], start=[150,10] );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-05-move.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Crop</td>
+    <td><pre>
+...
+// Gets a small part of the image
+// Remember image y goes from top to bottom
+// Note: this is faster to crop the image using image tools :)
+eyes       = imageCrop( pinguin, size=[60,30], start=[20,15]);
+canvas     = drawImage ( eyes, empty );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-06-crop.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>First layer</td>
+    <td><pre>
+...
+// Specify a first layer thickness
+flat       = canvas2mesh( canvas, minlayer=10 );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-07-first-layer.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Thickness</td>
+    <td><pre>
+...
+// Specify image thickness
+flat       = canvas2mesh( canvas, thickness=10 );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-08-thickness.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Skin</td>
+    <td><pre>
+...
+// If we don't need base plate
+flat       = canvas2mesh( canvas, skin=true );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-09-skin.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Negative</td>
+    <td><pre>
+...
+// Negative image
+flat       = canvas2mesh( canvas, positive=false );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-10-negative.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Cylinder</td>
+    <td><pre>
+...
+// The canvas MUST have size [2,1] for correct projection on cylinder
+empty      = newCanvas( [2,1], [2*$fn,$fn] );
+...
+// Projection of the points on a cylinder
+// The cylinder can modify aspect ration as well
+// To prevent this must height=3.14*radius
+//    This is done by default if we don't give either radius or height
+projected  = projectCylinder( getMeshVertices(flat), radius=50 );
+bent       = newMesh( projected, getMeshFaces(flat) );
+meshPolyhedron ( bent );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-11-cylinder.png" width="200"/></td>
+</tr>
+
+<tr>
+    <td>Sphere</td>
+    <td><pre>
+...
+// The canvas MUST have size [2,1] for correct projection on sphere
+empty      = newCanvas( [2,1], [2*$fn,$fn] );
+...
+// Reduce image to avoid ugly triangles on top of sphere
+// Everything we've seen (crop/scale/move/negative...) works
+//   works here as well
+canvas     = drawImage ( pinguin, empty, [undef,0.5] );
+
+// The sphere is a closed volume we only need the surface
+flat       = canvas2mesh( canvas, skin=true );
+
+// Projection of the points on a sphere
+projected  = projectSphereCylindrical( getMeshVertices(flat), radius=100 );
+bent       = newMesh( projected, getMeshFaces(flat) );
+meshPolyhedron ( bent );
+...
+</pre>
+    </td>
+    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-12-sphere.png" width="200"/></td>
+</tr>
+
+</table>

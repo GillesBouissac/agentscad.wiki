@@ -20,6 +20,10 @@
 
 [[img/panel-snap-joint.png|Snap Joint|]]
 
+## [[Tutorial for canvas|Canvas]]
+
+[[img/panel-canvas.png|Canvas|]]
+
 ## [[Tutorial for glue shapes|Glue shapes]]
 
 [[img/panel-glue.png|Glue shapes|]]
