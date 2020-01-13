@@ -31,6 +31,8 @@ use &lt;agentscad/extensions.scad&gt;
 use &lt;agentscad/mesh.scad&gt;
 use &lt;agentscad/canvas.scad&gt;
 </br>
+use &lt;clipart-library-pinguin.scad&gt;
+</br>
 // We use $fn for number of pixels to be able to have fast rendering
 //   during design. We can set $fn to higher value for final rendering.
 $fn=50;
