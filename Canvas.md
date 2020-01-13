@@ -26,14 +26,14 @@ Use <a href="https://github.com/JustinSDK/img2gray">img2gray</a> to convert your
 > python img2gray.py &lt;myimage&gt; &lt;myimage&gt;.scad
 </br>
 Then in a new file, import required libraries before we start:
+</br>
 use &lt;agentscad/extensions.scad&gt;
 use &lt;agentscad/mesh.scad&gt;
 use &lt;agentscad/canvas.scad&gt;
-
+</br>
 // We use $fn for number of pixels to be able to have fast rendering
 //   during design. We can set $fn to higher value for final rendering.
 $fn=50;
-
 </pre>
     </td>
     <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="200"/></td>
