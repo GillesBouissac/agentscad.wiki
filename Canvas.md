@@ -22,16 +22,16 @@
     <td><pre>
 Use <a href="https://github.com/JustinSDK/img2gray">img2gray</a> to convert your image to a scad file:
 $ pip install opencv-python
-$ python img2gray.py <a href="http://clipart-library.com/clipart/709738.htm">clipart-library-pinguin.jpg</a> clipart-library-pinguin.scad
+$ python img2gray.py <a href="http://clipart-library.com/clipart/709738.htm">clipart-library-penguin.jpg</a> clipart-library-penguin.scad
 The output scad file contains a single function derived from the file name:
-            levels_clipartlibrarypinguin()
+            levels_clipartlibrarypenguin()
 </br>
 Then in a new file, import required libraries before we start:
 </br>
 use &lt;agentscad/extensions.scad&gt;
 use &lt;agentscad/mesh.scad&gt;
 use &lt;agentscad/canvas.scad&gt;
-use &lt;clipart-library-pinguin.scad&gt;
+use &lt;clipart-library-penguin.scad&gt;
 </br>
 // We use $fn for number of pixels to be able to have fast rendering
 //   during design. We can set $fn to higher value for final rendering.
@@ -49,9 +49,9 @@ $fn=50;
 // Creates an empty canvas with dimension and number of pixels
 empty      = newCanvas( [200,100], [2*$fn,$fn] );
 // Load image levels
-pinguin    = levels_clipartlibrarypinguin();
+penguin    = levels_clipartlibrarypenguin();
 // Draw the image in the canvas
-canvas     = drawImage ( pinguin, empty );
+canvas     = drawImage ( penguin, empty );
 // Makes a 3D mesh with canvas
 flat       = canvas2mesh( canvas );
 
@@ -70,13 +70,13 @@ meshPolyhedron ( flat );
 ...
 // Draw the image resized
 // preserves aspect ratio is on, these 3 method gives same result:
-// canvas     = drawImage ( pinguin, empty, size=[40,40] );
-// canvas     = drawImage ( pinguin, empty, size=[40,undef] );
-// canvas     = drawImage ( pinguin, empty, size=[40,&lt;any number&gt;] );
-// canvas     = drawImage ( pinguin, empty, size=[40] );
-// canvas     = drawImage ( pinguin, empty, size=[&lt;any number&gt;,40] );
+// canvas     = drawImage ( penguin, empty, size=[40,40] );
+// canvas     = drawImage ( penguin, empty, size=[40,undef] );
+// canvas     = drawImage ( penguin, empty, size=[40,&lt;any number&gt;] );
+// canvas     = drawImage ( penguin, empty, size=[40] );
+// canvas     = drawImage ( penguin, empty, size=[&lt;any number&gt;,40] );
 // The missing or incorrect value is ignored and recomputed
-canvas     = drawImage ( pinguin, empty, size=[150,40] );
+canvas     = drawImage ( penguin, empty, size=[150,40] );
 ...
 </pre>
     </td>
@@ -91,7 +91,7 @@ canvas     = drawImage ( pinguin, empty, size=[150,40] );
 ...
 // Draw the image resized, preserve aspect ratio is off
 // Now the image is squashed to fit the dimension specified
-canvas     = drawImage ( pinguin, empty, size=[150,40], preserve=false );
+canvas     = drawImage ( penguin, empty, size=[150,40], preserve=false );
 ...
 </pre>
     </td>
@@ -106,7 +106,7 @@ canvas     = drawImage ( pinguin, empty, size=[150,40], preserve=false );
 ...
 // Draw the image moved, preserve aspect ratio is on
 // Now the image is moved in the canvas at specified position
-canvas     = drawImage ( pinguin, empty, size=[40], start=[150,10] );
+canvas     = drawImage ( penguin, empty, size=[40], start=[150,10] );
 ...
 </pre>
     </td>
@@ -122,7 +122,7 @@ canvas     = drawImage ( pinguin, empty, size=[40], start=[150,10] );
 // Gets a small part of the image
 // Remember image 'y' goes from top to bottom
 // Note: this is faster to crop the image using image tools :)
-eyes       = imageCrop( pinguin, size=[60,30], start=[20,15]);
+eyes       = imageCrop( penguin, size=[60,30], start=[20,15]);
 canvas     = drawImage ( eyes, empty );
 ...
 </pre>
@@ -220,7 +220,7 @@ empty      = newCanvas( [2,1], [2*$fn,$fn] );
 // Reduce image to avoid ugly triangles on top of sphere
 // Everything we've seen (crop/scale/move/negative...) works
 //   works here as well
-canvas     = drawImage ( pinguin, empty, [undef,0.5] );
+canvas     = drawImage ( penguin, empty, [undef,0.5] );
 
 // The sphere is a closed volume we only need the surface
 flat       = canvas2mesh( canvas, skin=true );
