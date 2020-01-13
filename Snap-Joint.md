@@ -33,7 +33,7 @@ snapJoint(joint);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-01-int.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-01-int.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -51,7 +51,7 @@ snapJoint(joint_e);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-02-int-ext.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-02-int-ext.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -70,7 +70,7 @@ snapJoint(joint_e);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-03-gap.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-03-gap.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -87,7 +87,7 @@ snapJoint(joint_e);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-04-cut.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-04-cut.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -104,7 +104,7 @@ snapJoint(joint_e);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-05-poly-5.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-05-poly-5.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -123,7 +123,7 @@ snapJoint(joint_e);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-06-poly-4.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-06-poly-4.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -143,7 +143,7 @@ snapJoint(joint_e);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-07-cut-ext.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-07-cut-ext.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -160,7 +160,7 @@ snapJoint(joint);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-08-height-thickness.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-08-height-thickness.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -178,7 +178,7 @@ snapJoint(joint);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-09-hook.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-09-hook.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -197,7 +197,7 @@ snapJoint(joint);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-10-spring_w.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-10-spring_w.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -217,7 +217,7 @@ snapJoint(joint);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-11-spring_a.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-11-spring_a.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -235,7 +235,7 @@ snapJoint(joint);
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-12-cut-prms.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/snap-joint-12-cut-prms.png" width="400"/></td>
 </tr>
 
 </table>
