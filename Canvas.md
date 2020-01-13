@@ -30,7 +30,6 @@ Then in a new file, import required libraries before we start:
 use &lt;agentscad/extensions.scad&gt;
 use &lt;agentscad/mesh.scad&gt;
 use &lt;agentscad/canvas.scad&gt;
-</br>
 use &lt;clipart-library-pinguin.scad&gt;
 </br>
 // We use $fn for number of pixels to be able to have fast rendering
