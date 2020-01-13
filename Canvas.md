@@ -40,7 +40,7 @@ $fn=50;
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -61,7 +61,7 @@ meshPolyhedron ( flat );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-02-simple-flat.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-02-simple-flat.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -82,7 +82,7 @@ canvas     = drawImage ( penguin, empty, size=[150,40] );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-03-resize.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-03-resize.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -97,7 +97,7 @@ canvas     = drawImage ( penguin, empty, size=[150,40], preserve=false );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-04-aspect-ratio.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-04-aspect-ratio.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -112,7 +112,7 @@ canvas     = drawImage ( penguin, empty, size=[40], start=[150,10] );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-05-move.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-05-move.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -129,7 +129,7 @@ canvas     = drawImage ( eyes, empty );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-06-crop.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-06-crop.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -143,7 +143,7 @@ flat       = canvas2mesh( canvas, minlayer=10 );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-07-first-layer.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-07-first-layer.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -157,7 +157,7 @@ flat       = canvas2mesh( canvas, thickness=10 );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-08-thickness.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-08-thickness.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -171,7 +171,7 @@ flat       = canvas2mesh( canvas, skin=true );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-09-skin.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-09-skin.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -185,7 +185,7 @@ flat       = canvas2mesh( canvas, positive=false );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-10-negative.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-10-negative.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -207,7 +207,7 @@ meshPolyhedron ( bent );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-11-cylinder.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-11-cylinder.png" width="400"/></td>
 </tr>
 
 <tr>
@@ -234,7 +234,7 @@ meshPolyhedron ( bent );
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-12-sphere.png" width="200"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-12-sphere.png" width="400"/></td>
 </tr>
 
 </table>
