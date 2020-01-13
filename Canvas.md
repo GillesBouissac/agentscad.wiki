@@ -23,7 +23,7 @@
     <td><pre>
 Use [img2gray](https://github.com/JustinSDK/img2gray) to convert your image to a scad file:
 > pip install opencv-python
-> python img2gray.py <myimage> <myimage>.scad
+> python img2gray.py &lt;myimage&gt; &lt;myimage&gt;.scad
 
 In a new file, import required libraries:
 use &lt;agentscad/extensions.scad&gt;
