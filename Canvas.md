@@ -21,7 +21,7 @@
 <tr>
     <td>Prepare</td>
     <td><pre>
-Use [img2gray](https://github.com/JustinSDK/img2gray) to convert your image to a scad file:
+Use ![img2gray](https://github.com/JustinSDK/img2gray) to convert your image to a scad file:
 > pip install opencv-python
 > python img2gray.py &lt;myimage&gt; &lt;myimage&gt;.scad
 
