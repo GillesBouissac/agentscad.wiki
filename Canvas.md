@@ -24,8 +24,8 @@
 Use <a href="https://github.com/JustinSDK/img2gray">img2gray</a> to convert your image to a scad file:
 > pip install opencv-python
 > python img2gray.py &lt;myimage&gt; &lt;myimage&gt;.scad
-
-In a new file, import required libraries:
+</br>
+Then in a new file, import required libraries before we start:
 use &lt;agentscad/extensions.scad&gt;
 use &lt;agentscad/mesh.scad&gt;
 use &lt;agentscad/canvas.scad&gt;
