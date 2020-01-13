@@ -15,11 +15,10 @@
 <tr>
 <th>Step</th>
 <th>Code</th>
-<th>Result</th>
 </tr>
 
 <tr>
-    <td>Prepare</td>
+    <td rowspan="2">Prepare</td>
     <td><pre>
 Use <a href="https://github.com/JustinSDK/img2gray">img2gray</a> to convert your image to a scad file:
 $ pip install opencv-python
@@ -37,11 +36,13 @@ use &lt;clipart-library-pinguin.scad&gt;
 $fn=50;
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Flat</td>
+    <td rowspan="2">Flat</td>
     <td><pre>
 // Creates an empty canvas with dimension and number of pixels
 empty      = newCanvas( [200,100], [2*$fn,$fn] );
@@ -56,11 +57,13 @@ flat       = canvas2mesh( canvas );
 meshPolyhedron ( flat );
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-02-simple-flat.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-02-simple-flat.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Resize</td>
+    <td rowspan="2">Resize</td>
     <td><pre>
 ...
 // Draw the image resized
@@ -73,11 +76,13 @@ canvas     = drawImage ( pinguin, empty, size=[40,40] );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-03-resize.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-03-resize.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Aspect Ratio</td>
+    <td rowspan="2">Aspect Ratio</td>
     <td><pre>
 ...
 // Draw the image resized, preserve aspect ratio is off
@@ -86,11 +91,13 @@ canvas     = drawImage ( pinguin, empty, size=[150,40], preserve=false );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-04-aspect-ratio.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-04-aspect-ratio.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Move</td>
+    <td rowspan="2">Move</td>
     <td><pre>
 ...
 // Draw the image resized, preserve aspect ratio is off
@@ -99,11 +106,13 @@ canvas     = drawImage ( pinguin, empty, size=[40], start=[150,10] );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-05-move.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-05-move.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Crop</td>
+    <td rowspan="2">Crop</td>
     <td><pre>
 ...
 // Gets a small part of the image
@@ -114,11 +123,13 @@ canvas     = drawImage ( eyes, empty );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-06-crop.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-06-crop.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>First layer</td>
+    <td rowspan="2">First layer</td>
     <td><pre>
 ...
 // Specify a first layer thickness
@@ -126,11 +137,13 @@ flat       = canvas2mesh( canvas, minlayer=10 );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-07-first-layer.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-07-first-layer.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Thickness</td>
+    <td rowspan="2">Thickness</td>
     <td><pre>
 ...
 // Specify image thickness
@@ -138,11 +151,13 @@ flat       = canvas2mesh( canvas, thickness=10 );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-08-thickness.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-08-thickness.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Skin</td>
+    <td rowspan="2">Skin</td>
     <td><pre>
 ...
 // If we don't need base plate
@@ -150,11 +165,13 @@ flat       = canvas2mesh( canvas, skin=true );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-09-skin.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-09-skin.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Negative</td>
+    <td rowspan="2">Negative</td>
     <td><pre>
 ...
 // Negative image
@@ -162,11 +179,13 @@ flat       = canvas2mesh( canvas, positive=false );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-10-negative.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-10-negative.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Cylinder</td>
+    <td rowspan="2">Cylinder</td>
     <td><pre>
 ...
 // The canvas MUST have size [2,1] for correct projection on cylinder
@@ -182,11 +201,13 @@ meshPolyhedron ( bent );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-11-cylinder.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-11-cylinder.png" width="200"/></td>
 </tr>
 
 <tr>
-    <td>Sphere</td>
+    <td rowspan="2">Sphere</td>
     <td><pre>
 ...
 // The canvas MUST have size [2,1] for correct projection on sphere
@@ -207,7 +228,9 @@ meshPolyhedron ( bent );
 ...
 </pre>
     </td>
-    <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-12-sphere.png" width="200"/></td>
+</tr>
+<tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-12-sphere.png" width="200"/></td>
 </tr>
 
 </table>
