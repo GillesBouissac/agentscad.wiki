@@ -102,8 +102,8 @@ canvas     = drawImage ( pinguin, empty, size=[150,40], preserve=false );
     <td rowspan="2">Move</td>
     <td><pre>
 ...
-// Draw the image resized, preserve aspect ratio is off
-// Now the image is squashed to fit the dimension specified
+// Draw the image moved, preserve aspect ratio is on
+// Now the image is moved in the canvas at specified position
 canvas     = drawImage ( pinguin, empty, size=[40], start=[150,10] );
 ...
 </pre>
@@ -118,7 +118,7 @@ canvas     = drawImage ( pinguin, empty, size=[40], start=[150,10] );
     <td><pre>
 ...
 // Gets a small part of the image
-// Remember image y goes from top to bottom
+// Remember image 'y' goes from top to bottom
 // Note: this is faster to crop the image using image tools :)
 eyes       = imageCrop( pinguin, size=[60,30], start=[20,15]);
 canvas     = drawImage ( eyes, empty );
