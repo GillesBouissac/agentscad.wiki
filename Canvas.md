@@ -40,7 +40,7 @@ $fn=50;
     </td>
 </tr>
 <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="400"/></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/canvas-01-prepare.png" width="200"/></td>
 </tr>
 
 <tr>
