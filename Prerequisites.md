@@ -9,6 +9,7 @@ Libraries listed above must be installed in:
   * Windows: My Documents\OpenSCAD\libraries
   * Linux: $HOME/.local/share/OpenSCAD/libraries
   * Mac OS X: $HOME/Documents/OpenSCAD/libraries
+
 The folder `libraries` might not exist you have to create it yourself.
 
 Download as ZIP and unzip (or git clone) in `libraries` folder:
