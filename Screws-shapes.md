@@ -52,13 +52,13 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 </tr>
 </table>
 
-## Tutorial
-
 Direct access to the code of the tutorial for each standard:
 * [Metric Coarse tutorial](https://github.com/GillesBouissac/agentscad/blob/master/test/test-mx-screw-tutorial.scad)
 * [Metric Fine tutorial](https://github.com/GillesBouissac/agentscad/blob/master/test/test-mxf-screw-tutorial.scad)
 * [UNC tutorial](https://github.com/GillesBouissac/agentscad/blob/master/test/test-unc-screw-tutorial.scad)
 * [UNF tutorial](https://github.com/GillesBouissac/agentscad/blob/master/test/test-unf-screw-tutorial.scad)
+
+## Tutorial
 
 <table>
 <tr>
