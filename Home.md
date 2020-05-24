@@ -8,7 +8,7 @@
 
 [[img/panel-screw.png|Panel of Mx bolts|]]
 
-## [[Tutorial for metric threaded bolts|Metric threaded]]
+## [[Tutorial for metric threaded bolts|Screws threaded]]
 
 [[img/panel-thread.png|Panel of Mx threaded bolts|]]
 
