@@ -6,11 +6,11 @@
 
 ## [[Tutorial for metric bolts|Screws]]
 
-[[img/panel-mx-screw.png|Panel of Mx bolts|]]
+[[img/panel-screw.png|Panel of Mx bolts|]]
 
 ## [[Tutorial for metric threaded bolts|Metric threaded]]
 
-[[img/panel-mx-thread.png|Panel of Mx threaded bolts|]]
+[[img/panel-thread.png|Panel of Mx threaded bolts|]]
 
 ## [[Tutorial for hirthJoint|Hirth Joint]]
 
