@@ -17,6 +17,7 @@
 <td><pre>
 use &lt;agentscad/lib-screw.scad&gt;
 use &lt;agentscad/mx-screw.scad&gt;
+...
 module showcaseWalls( wh1, wh2, ww=200, wp=20 ) {
     translate ( [0,wp/2,0] )  {
         color( "LightSkyBlue" )
