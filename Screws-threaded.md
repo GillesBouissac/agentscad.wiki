@@ -57,6 +57,13 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>uncThread</pre></td>
 <td><pre>unfThread</pre></td>
 </tr>
+<tr>
+<td><pre>M6</pre></td>
+<td><pre>M6</pre></td>
+<td><pre>MF6</pre></td>
+<td><pre>UNC1_4</pre></td>
+<td><pre>UNF1_4</pre></td>
+</tr>
 </table>
 
 ## Tutorial
