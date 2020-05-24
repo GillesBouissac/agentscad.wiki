@@ -4,8 +4,15 @@
 
 [[See instructions here|Prerequisites]]
 
+## Adapt this tutorial to the standard you need
+
 This tutorial applies to all standards. The examples are given for metric coarse standard.
-Changes to do in the reading to adapt to other standards:
+
+Changes to do in the reading to adapt to other standards are summarized in this table:
+* MXC: Metric Coarse standard
+* MXF: Metric Fine standard
+* UNC: Unified National Coarse standard
+* UNF: Unified National Fine standard standard
 
 <table>
 <tr>
@@ -23,25 +30,25 @@ Changes to do in the reading to adapt to other standards:
 <td><pre>unf-screw.scad</pre></td>
 </tr>
 <tr>
-<td><pre>mxBolt...</pre></td>
-<td><pre>mxBolt...</pre></td>
-<td><pre>mxfBolt...</pre></td>
-<td><pre>uncBolt...</pre></td>
-<td><pre>unfBolt...</pre></td>
+<td><pre>mxBolt</pre></td>
+<td><pre>mxBolt</pre></td>
+<td><pre>mxfBolt</pre></td>
+<td><pre>uncBolt</pre></td>
+<td><pre>unfBolt</pre></td>
 </tr>
 <tr>
-<td><pre>mxNut...</pre></td>
-<td><pre>mxNut...</pre></td>
-<td><pre>mxfNut...</pre></td>
-<td><pre>uncNut...</pre></td>
-<td><pre>unfNut...</pre></td>
+<td><pre>mxNut</pre></td>
+<td><pre>mxNut</pre></td>
+<td><pre>mxfNut</pre></td>
+<td><pre>uncNut</pre></td>
+<td><pre>unfNut</pre></td>
 </tr>
 <tr>
-<td><pre>mxClone...</pre></td>
-<td><pre>mxClone...</pre></td>
-<td><pre>mxfClone...</pre></td>
-<td><pre>uncClone...</pre></td>
-<td><pre>unfClone...</pre></td>
+<td><pre>mxClone</pre></td>
+<td><pre>mxClone</pre></td>
+<td><pre>mxfClone</pre></td>
+<td><pre>uncClone</pre></td>
+<td><pre>unfClone</pre></td>
 </tr>
 </table>
 
