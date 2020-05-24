@@ -89,7 +89,7 @@ difference() {
 difference() {
     showcaseWalls (3,10,15);
     mxBoltHexagonalPassage (screw);
-    translate( [0,0,-mxGetThreadL(screw)] )
+    translate( [0,0,-screwGetThreadL(screw)] )
         mxNutPassage (screw);
 }
 </pre></td>
@@ -99,7 +99,7 @@ difference() {
 <td>Hexagonal nut</td>
 <td><pre>
 ...
-translate( [0,0,-mxGetThreadL(screw)] )
+translate( [0,0,-screwGetThreadL(screw)] )
     %mxNutHexagonal (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-08-nut-hexa.png" width="200"/></td>
@@ -108,7 +108,7 @@ translate( [0,0,-mxGetThreadL(screw)] )
 <td>Square nut</td>
 <td><pre>
 ...
-translate( [0,0,-mxGetThreadL(screw)] )
+translate( [0,0,-screwGetThreadL(screw)] )
     %mxNutSquare (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-09-nut-square.png" width="200"/></td>
@@ -120,7 +120,7 @@ translate( [0,0,-mxGetThreadL(screw)] )
 difference() {
     showcaseWalls (3,10,15);
     mxBoltHexagonalPassage (screw);
-    translate( [0,0,-mxGetThreadL(screw)] )
+    translate( [0,0,-screwGetThreadL(screw)] )
         mxNutHexagonalPassage (screw);
 }
 </pre></td>
@@ -134,11 +134,11 @@ difference() {
     translate ( [0,-3,0] )
         showcaseWalls (3,10,15);
     mxBoltPassage (screw);
-    translate( [0,0,-mxGetThreadL(screw)+4] )
+    translate( [0,0,-screwGetThreadL(screw)+4] )
         mxNutSquarePassage (screw);
 }
 %mxBoltHexagonal (mxClone(screw,12));
-translate( [0,0,-mxGetThreadL(screw)+4] )
+translate( [0,0,-screwGetThreadL(screw)+4] )
     %mxNutSquare (screw);
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/mx-screw-11-nut-tight-square.png" width="200"/></td>
