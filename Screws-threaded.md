@@ -66,6 +66,9 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 </tr>
 </table>
 
+This very simple code shows differences between standards:
+* [Thread comparison code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-thread-comparison.scad)
+
 ## Tutorial
 
 <table>
