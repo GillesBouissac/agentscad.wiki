@@ -12,7 +12,9 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 * MXC: Metric Coarse standard (International standard)
 * MXF: Metric Fine standard (International standard)
 * UNC: Unified National Coarse standard (US standard)
-* UNF: Unified National Fine standard standard (US standard)
+* UNF: Unified National Fine standard (US standard)
+* BSW: British Standard Whitworth standard (UK standard)
+* BSF: British Standard Fine standard standard (UK standard)
 
 <table>
 <tr>
@@ -21,6 +23,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <th>MXF</th>
 <th>UNC</th>
 <th>UNF</th>
+<th>BSW</th>
+<th>BSF</th>
 </tr>
 <tr>
 <td><pre>mx-screw.scad</pre></td>
@@ -28,6 +32,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxf-screw.scad</pre></td>
 <td><pre>unc-screw.scad</pre></td>
 <td><pre>unf-screw.scad</pre></td>
+<td><pre>bsw-screw.scad</pre></td>
+<td><pre>bsf-screw.scad</pre></td>
 </tr>
 <tr>
 <td><pre>mx-thread.scad</pre></td>
@@ -35,6 +41,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxf-thread.scad</pre></td>
 <td><pre>unc-thread.scad</pre></td>
 <td><pre>unf-thread.scad</pre></td>
+<td><pre>bsw-thread.scad</pre></td>
+<td><pre>bsf-thread.scad</pre></td>
 </tr>
 <tr>
 <td><pre>mxBolt</pre></td>
@@ -42,6 +50,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxfBolt</pre></td>
 <td><pre>uncBolt</pre></td>
 <td><pre>unfBolt</pre></td>
+<td><pre>bswBolt</pre></td>
+<td><pre>bsfBolt</pre></td>
 </tr>
 <tr>
 <td><pre>mxNut</pre></td>
@@ -49,6 +59,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxfNut</pre></td>
 <td><pre>uncNut</pre></td>
 <td><pre>unfNut</pre></td>
+<td><pre>bswNut</pre></td>
+<td><pre>bsfNut</pre></td>
 </tr>
 <tr>
 <td><pre>mxThread</pre></td>
@@ -56,6 +68,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxfThread</pre></td>
 <td><pre>uncThread</pre></td>
 <td><pre>unfThread</pre></td>
+<td><pre>bswThread</pre></td>
+<td><pre>bsfThread</pre></td>
 </tr>
 <tr>
 <td><pre>M6</pre></td>
@@ -63,6 +77,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>MF6</pre></td>
 <td><pre>UNC1_4</pre></td>
 <td><pre>UNF1_4</pre></td>
+<td><pre>BSW5_32</pre></td>
+<td><pre>BSF5_32</pre></td>
 </tr>
 </table>
 
