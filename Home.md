@@ -4,11 +4,11 @@
 
 [[See instructions here|Prerequisites]]
 
-## [[Tutorial for metric bolts|Screws]]
+## [[Tutorial for metric bolts|Screws shapes]]
 
 [[img/panel-screw.png|Panel of Mx bolts|]]
 
-## [[Tutorial for metric threaded bolts|Screws threaded]]
+## [[Tutorial for metric threaded bolts|Screws Threaded]]
 
 [[img/panel-thread.png|Panel of Mx threaded bolts|]]
 
