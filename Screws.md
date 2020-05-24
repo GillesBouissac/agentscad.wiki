@@ -1,8 +1,49 @@
-# Metric bolts and nuts placeholders
+# Tutorial for screws, bolts and nuts shapes and passages
 
 ## Prerequisites
 
 [[See instructions here|Prerequisites]]
+
+This tutorial applies to all standards. The examples are given for metric coarse standard.
+Changes to do in the reading to adapt to other standards:
+
+<table>
+<tr>
+<th>Tutorial code</th>
+<th>MXC</th>
+<th>MXF</th>
+<th>UNC</th>
+<th>UNF</th>
+</tr>
+<tr>
+<td><pre>mx-screw.scad</pre></td>
+<td><pre>mx-screw.scad</pre></td>
+<td><pre>mxf-screw.scad</pre></td>
+<td><pre>unc-screw.scad</pre></td>
+<td><pre>unf-screw.scad</pre></td>
+</tr>
+<tr>
+<td><pre>mxBolt...</pre></td>
+<td><pre>mxBolt...</pre></td>
+<td><pre>mxfBolt...</pre></td>
+<td><pre>uncBolt...</pre></td>
+<td><pre>unfBolt...</pre></td>
+</tr>
+<tr>
+<td><pre>mxNut...</pre></td>
+<td><pre>mxNut...</pre></td>
+<td><pre>mxfNut...</pre></td>
+<td><pre>uncNut...</pre></td>
+<td><pre>unfNut...</pre></td>
+</tr>
+<tr>
+<td><pre>mxClone...</pre></td>
+<td><pre>mxClone...</pre></td>
+<td><pre>mxfClone...</pre></td>
+<td><pre>uncClone...</pre></td>
+<td><pre>unfClone...</pre></td>
+</tr>
+</table>
 
 ## Tutorial
 
