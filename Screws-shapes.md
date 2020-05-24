@@ -50,6 +50,13 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>uncClone</pre></td>
 <td><pre>unfClone</pre></td>
 </tr>
+<tr>
+<td><pre>M3</pre></td>
+<td><pre>M3</pre></td>
+<td><pre>MF3</pre></td>
+<td><pre>UNC_N5</pre></td>
+<td><pre>UNF_N5</pre></td>
+</tr>
 </table>
 
 Direct access to the code of the tutorial for each standard:
