@@ -12,7 +12,9 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 * MXC: Metric Coarse standard (International standard)
 * MXF: Metric Fine standard (International standard)
 * UNC: Unified National Coarse standard (US standard)
-* UNF: Unified National Fine standard standard (US standard)
+* UNF: Unified National Fine standard (US standard)
+* BSW: British Standard Whitworth (UK standard)
+* BSF: British Standard Fine (UK standard)
 
 <table>
 <tr>
@@ -21,6 +23,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <th>MXF</th>
 <th>UNC</th>
 <th>UNF</th>
+<th>BSW</th>
+<th>BSF</th>
 </tr>
 <tr>
 <td><pre>mx-screw.scad</pre></td>
@@ -28,6 +32,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxf-screw.scad</pre></td>
 <td><pre>unc-screw.scad</pre></td>
 <td><pre>unf-screw.scad</pre></td>
+<td><pre>bsw-screw.scad</pre></td>
+<td><pre>bsf-screw.scad</pre></td>
 </tr>
 <tr>
 <td><pre>mxBolt</pre></td>
@@ -35,6 +41,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxfBolt</pre></td>
 <td><pre>uncBolt</pre></td>
 <td><pre>unfBolt</pre></td>
+<td><pre>bswBolt</pre></td>
+<td><pre>bsfBolt</pre></td>
 </tr>
 <tr>
 <td><pre>mxNut</pre></td>
@@ -42,6 +50,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxfNut</pre></td>
 <td><pre>uncNut</pre></td>
 <td><pre>unfNut</pre></td>
+<td><pre>bswNut</pre></td>
+<td><pre>bsfNut</pre></td>
 </tr>
 <tr>
 <td><pre>mxClone</pre></td>
@@ -49,6 +59,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>mxfClone</pre></td>
 <td><pre>uncClone</pre></td>
 <td><pre>unfClone</pre></td>
+<td><pre>bswClone</pre></td>
+<td><pre>bsfClone</pre></td>
 </tr>
 <tr>
 <td><pre>M3</pre></td>
@@ -56,6 +68,8 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>MF3</pre></td>
 <td><pre>UNC_N5</pre></td>
 <td><pre>UNF_N5</pre></td>
+<td><pre>BSW5_32</pre></td>
+<td><pre>BSF5_32</pre></td>
 </tr>
 </table>
 
@@ -64,6 +78,8 @@ Direct access to the code of the tutorial for each standard:
 * [Metric Fine tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-mxf-screw-tutorial.scad)
 * [UNC tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-unc-screw-tutorial.scad)
 * [UNF tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-unf-screw-tutorial.scad)
+* [BSW tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-bsw-screw-tutorial.scad)
+* [BSF tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-bsf-screw-tutorial.scad)
 
 ## Tutorial
 
