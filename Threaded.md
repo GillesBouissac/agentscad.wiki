@@ -51,11 +51,11 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 <td><pre>unfNut</pre></td>
 </tr>
 <tr>
-<td><pre>mxClone</pre></td>
-<td><pre>mxClone</pre></td>
-<td><pre>mxfClone</pre></td>
-<td><pre>uncClone</pre></td>
-<td><pre>unfClone</pre></td>
+<td><pre>mxThread</pre></td>
+<td><pre>mxThread</pre></td>
+<td><pre>mxfThread</pre></td>
+<td><pre>uncThread</pre></td>
+<td><pre>unfThread</pre></td>
 </tr>
 </table>
 
