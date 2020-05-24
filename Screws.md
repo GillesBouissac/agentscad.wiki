@@ -9,8 +9,8 @@
 This tutorial applies to all standards. The examples are given for metric coarse standard.
 
 Changes to do in the reading to adapt to other standards are summarized in this table:
-* MXC: Metric Coarse standard
-* MXF: Metric Fine standard
+* MXC: Metric Coarse standard (International standard)
+* MXF: Metric Fine standard (International standard)
 * UNC: Unified National Coarse standard (US standard)
 * UNF: Unified National Fine standard standard (US standard)
 
