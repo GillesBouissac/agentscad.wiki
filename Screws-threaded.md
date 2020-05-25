@@ -4,7 +4,7 @@
 
 [[See instructions here|Prerequisites]]
 
-## Adapt this tutorial to the standard you need
+## Adapt the reading to the standard you need
 
 This tutorial applies to all standards. The examples are given for metric coarse standard.
 
