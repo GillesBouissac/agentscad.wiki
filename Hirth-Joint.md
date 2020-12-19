@@ -5,6 +5,26 @@
 
 [[See instructions here|Prerequisites]]
 
+## Notes
+
+The center hole diameter is computed to be the minimal diameter printable with a 3D printer with 0.4 nozzle. On this minimal diameter each tooth is 3 nozzle wide.
+To avoid this constraint we can set the special variable `$nozzle=0` to reduce the diameter to 0. Then we can make a difference with a cylinder to get a center hole with any diameter:
+
+```
+$nozzle=0;
+difference() {
+    hirthJointSinus( ... );
+    cylinder( ... );
+}
+```
+or
+```
+difference() {
+    hirthJointSinus( ..., $nozzle=0 );
+    cylinder( ... );
+}
+```
+
 ## Tutorial
 
 <table>
