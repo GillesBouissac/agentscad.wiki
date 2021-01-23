@@ -16,6 +16,7 @@ Download as ZIP and unzip (or git clone) in `libraries` folder:
   * https://github.com/openscad/scad-utils
   * https://github.com/openscad/list-comprehension-demos
   * https://github.com/GillesBouissac/agentscad
+Note: The zip files contains the branch name (ie: master), this folder must be removed before install.
 
 The result should be:
 
