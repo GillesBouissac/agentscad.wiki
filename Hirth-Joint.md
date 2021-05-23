@@ -33,7 +33,7 @@ difference() {
 <th>Code</th>
 <th>Result</th>
 </tr>
-<tr>
+<tr id="tuto-sinus">
 <td>Sinusoidal</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
@@ -46,7 +46,7 @@ hirthJointSinus( 10, 21, 1.2 );
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-sinus.png" width="200"/></td>
 </tr>
-<tr>
+<tr id="tuto-shoulder">
 <td>Shoulder</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
@@ -60,7 +60,7 @@ hirthJointSinus( 10, 21, 1.2, 2 );
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-shoulder.png" width="200"/></td>
 </tr>
-<tr>
+<tr id="tuto-inlay">
 <td>Inlay</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
@@ -75,7 +75,7 @@ hirthJointSinus( 10, 21, 1.2, 2, 1 );
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-inlay.png" width="200"/></td>
 </tr>
-<tr>
+<tr id="tuto-triangle">
 <td>Triangle</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
@@ -90,7 +90,7 @@ hirthJointTriangle( 10, 21, 1.2, 1, 1 );
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-triangle.png" width="200"/></td>
 </tr>
-<tr>
+<tr id="tuto-rectangle">
 <td>Rectangle</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
@@ -105,8 +105,7 @@ hirthJointRectangle( 10, 21, 1.2, 1, 1 );
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-rectangle.png" width="200"/></td>
 </tr>
-<tr>
-<tr>
+<tr id="tuto-rmin">
 <td>rmin</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
@@ -122,7 +121,7 @@ hirthJointRectangle( 10, 21, 1.2, 1, 1, rmin=0 );
 </pre></td>
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-rectangle-rmin.png" width="200"/></td>
 </tr>
-<tr>
+<tr id="tuto-passage">
 <td>Passage</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
