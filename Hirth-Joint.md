@@ -106,6 +106,23 @@ hirthJointRectangle( 10, 21, 1.2, 1, 1 );
 <td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-rectangle.png" width="200"/></td>
 </tr>
 <tr>
+<tr>
+<td>rmin</td>
+<td><pre>
+use &lt;agentscad/hirth-joint.scad&gt;
+$fn=100;
+// Rectangle profile
+//   Radius:          10 mm
+//   Nb tooth:        21
+//   Tooth height:    1.2 mm
+//   Shoulder height: 1 mm
+//   Inlay height:    1 mm
+//   Override minimal radius: 0
+hirthJointRectangle( 10, 21, 1.2, 1, 1, rmin=0 );
+</pre></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-rectangle.png" width="200"/></td>
+</tr>
+<tr>
 <td>Passage</td>
 <td><pre>
 use &lt;agentscad/hirth-joint.scad&gt;
