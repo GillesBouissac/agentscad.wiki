@@ -120,7 +120,7 @@ $fn=100;
 //   Override minimal radius: 0
 hirthJointRectangle( 10, 21, 1.2, 1, 1, rmin=0 );
 </pre></td>
-<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-rectangle.png" width="200"/></td>
+<td><img src="https://raw.githubusercontent.com/wiki/GillesBouissac/agentscad/img/hirth-joint-rectangle-rmin.png" width="200"/></td>
 </tr>
 <tr>
 <td>Passage</td>
