@@ -74,12 +74,12 @@ Changes to do in the reading to adapt to other standards are summarized in this 
 </table>
 
 Direct access to the code of the tutorial for each standard:
-* [Metric Coarse tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-mx-screw-tutorial.scad)
-* [Metric Fine tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-mxf-screw-tutorial.scad)
-* [UNC tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-unc-screw-tutorial.scad)
-* [UNF tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-unf-screw-tutorial.scad)
-* [BSW tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-bsw-screw-tutorial.scad)
-* [BSF tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/test-bsf-screw-tutorial.scad)
+* [Metric Coarse tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/screws/test-mx-screw-tutorial.scad)
+* [Metric Fine tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/screws/test-mxf-screw-tutorial.scad)
+* [UNC tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/screws/test-unc-screw-tutorial.scad)
+* [UNF tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/screws/test-unf-screw-tutorial.scad)
+* [BSW tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/screws/test-bsw-screw-tutorial.scad)
+* [BSF tutorial code](https://github.com/GillesBouissac/agentscad/blob/master/test/screws/test-bsf-screw-tutorial.scad)
 
 ## Tutorial
 
